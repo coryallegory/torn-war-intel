@@ -1,25 +1,25 @@
 {
-  "faction_id": 19,
-  "faction_name": "39th Street Killers",
-  "generated_at": 1795629766,
+  "faction_id": 41853,
+  "faction_name": "The Monarch Hangout",
+  "generated_at": 1795927933,
   "data": [
     {
-      "player_id": 239,
-      "fair_fight": 99.58,
-      "bs_estimate": 13019332438,
-      "bs_estimate_human": "13b",
-      "bss_public": 223773,
-      "last_updated": 1795486171,
+      "player_id": 19739,
+      "fair_fight": 41.88,
+      "bs_estimate": 2319899816,
+      "bs_estimate_human": "2.32b",
+      "bss_public": 94460,
+      "last_updated": 1795280783,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 223773,
-          "bs_estimate": 13019332438,
-          "bs_estimate_human": "13b",
-          "last_updated": 1795486171,
-          "fair_fight": 99.58
+          "bss_public": 94460,
+          "bs_estimate": 2319899816,
+          "bs_estimate_human": "2.32b",
+          "last_updated": 1795280783,
+          "fair_fight": 41.88
         },
         "premium": null,
         "spies": null
@@ -27,22 +27,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 15921,
-      "fair_fight": 44.28,
-      "bs_estimate": 2509132124,
-      "bs_estimate_human": "2.51b",
-      "bss_public": 98237,
-      "last_updated": 1794611965,
+      "player_id": 172283,
+      "fair_fight": 60.5,
+      "bs_estimate": 4914767038,
+      "bs_estimate_human": "4.91b",
+      "bss_public": 137488,
+      "last_updated": 1795883539,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 98237,
-          "bs_estimate": 2509132124,
-          "bs_estimate_human": "2.51b",
-          "last_updated": 1794611965,
-          "fair_fight": 44.28
+          "bss_public": 137488,
+          "bs_estimate": 4914767038,
+          "bs_estimate_human": "4.91b",
+          "last_updated": 1795883539,
+          "fair_fight": 60.5
         },
         "premium": null,
         "spies": null
@@ -50,22 +50,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 30453,
-      "fair_fight": 115.69,
-      "bs_estimate": 17619832094,
-      "bs_estimate_human": "17.6b",
-      "bss_public": 260324,
-      "last_updated": 1793291979,
+      "player_id": 226384,
+      "fair_fight": 48.52,
+      "bs_estimate": 3135141386,
+      "bs_estimate_human": "3.14b",
+      "bss_public": 109810,
+      "last_updated": 1795876217,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 260324,
-          "bs_estimate": 17619832094,
-          "bs_estimate_human": "17.6b",
-          "last_updated": 1793291979,
-          "fair_fight": 115.69
+          "bss_public": 109810,
+          "bs_estimate": 3135141386,
+          "bs_estimate_human": "3.14b",
+          "last_updated": 1795876217,
+          "fair_fight": 48.52
         },
         "premium": null,
         "spies": null
@@ -73,22 +73,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 55009,
-      "fair_fight": 58.32,
-      "bs_estimate": 4400965558,
-      "bs_estimate_human": "4.4b",
-      "bss_public": 130103,
-      "last_updated": 1795201013,
+      "player_id": 250158,
+      "fair_fight": 57.69,
+      "bs_estimate": 4461860000,
+      "bs_estimate_human": "4.46b",
+      "bss_public": 131000,
+      "last_updated": 1795212841,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 130103,
-          "bs_estimate": 4400965558,
-          "bs_estimate_human": "4.4b",
-          "last_updated": 1795201013,
-          "fair_fight": 58.32
+          "bss_public": 131000,
+          "bs_estimate": 4461860000,
+          "bs_estimate_human": "4.46b",
+          "last_updated": 1795212841,
+          "fair_fight": 57.69
         },
         "premium": null,
         "spies": null
@@ -96,21 +96,136 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 370830,
+      "player_id": 262593,
+      "fair_fight": 138.77,
+      "bs_estimate": 26351637749,
+      "bs_estimate_human": "26.4b",
+      "bss_public": 318359,
+      "last_updated": 1795873171,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 318359,
+          "bs_estimate": 26351637749,
+          "bs_estimate_human": "26.4b",
+          "last_updated": 1795873171,
+          "fair_fight": 138.77
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 298297,
+      "fair_fight": 114.04,
+      "bs_estimate": 17738614400,
+      "bs_estimate_human": "17.7b",
+      "bss_public": 261200,
+      "last_updated": 1795827486,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 261200,
+          "bs_estimate": 17738614400,
+          "bs_estimate_human": "17.7b",
+          "last_updated": 1795827486,
+          "fair_fight": 114.04
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 424208,
+      "fair_fight": 86.12,
+      "bs_estimate": 10058915425,
+      "bs_estimate_human": "10.1b",
+      "bss_public": 196693,
+      "last_updated": 1787442538,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 196693,
+          "bs_estimate": 10058915425,
+          "bs_estimate_human": "10.1b",
+          "last_updated": 1787442538,
+          "fair_fight": 86.12
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 427514,
+      "fair_fight": 52.12,
+      "bs_estimate": 3627545522,
+      "bs_estimate_human": "3.63b",
+      "bss_public": 118119,
+      "last_updated": 1795803126,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 118119,
+          "bs_estimate": 3627545522,
+          "bs_estimate_human": "3.63b",
+          "last_updated": 1795803126,
+          "fair_fight": 52.12
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 622226,
+      "fair_fight": 58.8,
+      "bs_estimate": 4637951136,
+      "bs_estimate_human": "4.64b",
+      "bss_public": 133560,
+      "last_updated": 1795814016,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 133560,
+          "bs_estimate": 4637951136,
+          "bs_estimate_human": "4.64b",
+          "last_updated": 1795814016,
+          "fair_fight": 58.8
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 623338,
       "fair_fight": 40.8,
-      "bs_estimate": 2122223926,
-      "bs_estimate_human": "2.12b",
-      "bss_public": 90346,
-      "last_updated": 1794102638,
+      "bs_estimate": 2198631179,
+      "bs_estimate_human": "2.2b",
+      "bss_public": 91958,
+      "last_updated": 1795869811,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 90346,
-          "bs_estimate": 2122223926,
-          "bs_estimate_human": "2.12b",
-          "last_updated": 1794102638,
+          "bss_public": 91958,
+          "bs_estimate": 2198631179,
+          "bs_estimate_human": "2.2b",
+          "last_updated": 1795869811,
           "fair_fight": 40.8
         },
         "premium": null,
@@ -119,39 +234,91 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 550104,
-      "fair_fight": null,
-      "bs_estimate": null,
-      "bs_estimate_human": null,
-      "bss_public": null,
-      "last_updated": null,
+      "player_id": 869994,
+      "fair_fight": 40.03,
+      "bs_estimate": 2114760692,
+      "bs_estimate_human": "2.11b",
+      "bss_public": 90187,
+      "last_updated": 1795878496,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
-        "bss": null,
+        "bss": {
+          "bss_public": 90187,
+          "bs_estimate": 2114760692,
+          "bs_estimate_human": "2.11b",
+          "last_updated": 1795878496,
+          "fair_fight": 40.03
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 915056,
+      "fair_fight": 74.24,
+      "bs_estimate": 7447758240,
+      "bs_estimate_human": "7.45b",
+      "bss_public": 169249,
+      "last_updated": 1795878404,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 169249,
+          "bs_estimate": 7447758240,
+          "bs_estimate_human": "7.45b",
+          "last_updated": 1795878404,
+          "fair_fight": 74.24
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 974336,
+      "fair_fight": 49.63,
+      "bs_estimate": 3283082827,
+      "bs_estimate_human": "3.28b",
+      "bss_public": 112371,
+      "last_updated": 1794687650,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 112371,
+          "bs_estimate": 3283082827,
+          "bs_estimate_human": "3.28b",
+          "last_updated": 1794687650,
+          "fair_fight": 49.63
+        },
         "premium": null,
         "spies": null
       },
       "premium_insights_available": false
     },
     {
-      "player_id": 571041,
-      "fair_fight": 60.85,
-      "bs_estimate": 4798781712,
-      "bs_estimate_human": "4.8b",
-      "bss_public": 135856,
-      "last_updated": 1794103980,
+      "player_id": 987952,
+      "fair_fight": 41.58,
+      "bs_estimate": 2285936317,
+      "bs_estimate_human": "2.29b",
+      "bss_public": 93766,
+      "last_updated": 1795280906,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 135856,
-          "bs_estimate": 4798781712,
-          "bs_estimate_human": "4.8b",
-          "last_updated": 1794103980,
-          "fair_fight": 60.85
+          "bss_public": 93766,
+          "bs_estimate": 2285936317,
+          "bs_estimate_human": "2.29b",
+          "last_updated": 1795280906,
+          "fair_fight": 41.58
         },
         "premium": null,
         "spies": null
@@ -159,22 +326,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 585152,
-      "fair_fight": 67.15,
-      "bs_estimate": 5862174328,
-      "bs_estimate_human": "5.86b",
-      "bss_public": 150156,
-      "last_updated": 1794105392,
+      "player_id": 1313583,
+      "fair_fight": 30.4,
+      "bs_estimate": 1199978025,
+      "bs_estimate_human": "1.2b",
+      "bss_public": 67936,
+      "last_updated": 1795916254,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 150156,
-          "bs_estimate": 5862174328,
-          "bs_estimate_human": "5.86b",
-          "last_updated": 1794105392,
-          "fair_fight": 67.15
+          "bss_public": 67936,
+          "bs_estimate": 1199978025,
+          "bs_estimate_human": "1.2b",
+          "last_updated": 1795916254,
+          "fair_fight": 30.4
         },
         "premium": null,
         "spies": null
@@ -182,712 +349,62 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 760224,
-      "fair_fight": 88.95,
-      "bs_estimate": 10362489884,
-      "bs_estimate_human": "10.4b",
-      "bss_public": 199639,
-      "last_updated": 1792986869,
+      "player_id": 1369370,
+      "fair_fight": 130.78,
+      "bs_estimate": 23381907499,
+      "bs_estimate_human": "23.4b",
+      "bss_public": 299884,
+      "last_updated": 1791063666,
       "source": "bss",
       "distribution": null,
-      "spies": [],
+      "spies": [
+        {
+          "strength": 2393797772,
+          "speed": 1947772594,
+          "defense": 13797682653,
+          "dexterity": 1001824815,
+          "total": 19141077834,
+          "last_updated": 1744058650,
+          "source": "tornstats",
+          "source_faction_id": 41853
+        }
+      ],
       "available_estimates": {
         "bss": {
-          "bss_public": 199639,
-          "bs_estimate": 10362489884,
-          "bs_estimate_human": "10.4b",
-          "last_updated": 1792986869,
-          "fair_fight": 88.95
+          "bss_public": 299884,
+          "bs_estimate": 23381907499,
+          "bs_estimate_human": "23.4b",
+          "last_updated": 1791063666,
+          "fair_fight": 130.78
         },
         "premium": null,
-        "spies": null
+        "spies": {
+          "bs_estimate": 19141077834,
+          "bs_estimate_human": "19.1b",
+          "last_updated": 1744058650,
+          "source": "tornstats",
+          "fair_fight": 105.8
+        }
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 795535,
-      "fair_fight": 50.79,
-      "bs_estimate": 3320586392,
-      "bs_estimate_human": "3.32b",
-      "bss_public": 113011,
-      "last_updated": 1795223869,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 113011,
-          "bs_estimate": 3320586392,
-          "bs_estimate_human": "3.32b",
-          "last_updated": 1795223869,
-          "fair_fight": 50.79
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 852964,
-      "fair_fight": 135.34,
-      "bs_estimate": 24177460645,
-      "bs_estimate_human": "24.2b",
-      "bss_public": 304943,
-      "last_updated": 1793526000,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 304943,
-          "bs_estimate": 24177460645,
-          "bs_estimate_human": "24.2b",
-          "last_updated": 1793526000,
-          "fair_fight": 135.34
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 955461,
-      "fair_fight": 105.28,
-      "bs_estimate": 14567853001,
-      "bs_estimate_human": "14.6b",
-      "bss_public": 236707,
-      "last_updated": 1793490701,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 236707,
-          "bs_estimate": 14567853001,
-          "bs_estimate_human": "14.6b",
-          "last_updated": 1793490701,
-          "fair_fight": 105.28
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 982874,
-      "fair_fight": 76.22,
-      "bs_estimate": 7578936895,
-      "bs_estimate_human": "7.58b",
-      "bss_public": 170733,
-      "last_updated": 1794102826,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 170733,
-          "bs_estimate": 7578936895,
-          "bs_estimate_human": "7.58b",
-          "last_updated": 1794102826,
-          "fair_fight": 76.22
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1264813,
-      "fair_fight": 101.95,
-      "bs_estimate": 13653004486,
-      "bs_estimate_human": "13.7b",
-      "bss_public": 229154,
-      "last_updated": 1795213543,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 229154,
-          "bs_estimate": 13653004486,
-          "bs_estimate_human": "13.7b",
-          "last_updated": 1795213543,
-          "fair_fight": 101.95
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1395147,
-      "fair_fight": 76.76,
-      "bs_estimate": 7689783018,
-      "bs_estimate_human": "7.69b",
-      "bss_public": 171977,
-      "last_updated": 1795565935,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 171977,
-          "bs_estimate": 7689783018,
-          "bs_estimate_human": "7.69b",
-          "last_updated": 1795565935,
-          "fair_fight": 76.76
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1476986,
-      "fair_fight": 141.57,
-      "bs_estimate": 26469472874,
-      "bs_estimate_human": "26.5b",
-      "bss_public": 319070,
-      "last_updated": 1794603539,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 319070,
-          "bs_estimate": 26469472874,
-          "bs_estimate_human": "26.5b",
-          "last_updated": 1794603539,
-          "fair_fight": 141.57
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1507564,
-      "fair_fight": 60.99,
-      "bs_estimate": 4821556398,
-      "bs_estimate_human": "4.82b",
-      "bss_public": 136178,
-      "last_updated": 1794582173,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 136178,
-          "bs_estimate": 4821556398,
-          "bs_estimate_human": "4.82b",
-          "last_updated": 1794582173,
-          "fair_fight": 60.99
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1688644,
-      "fair_fight": 65.46,
-      "bs_estimate": 5566633198,
-      "bs_estimate_human": "5.57b",
-      "bss_public": 146322,
-      "last_updated": 1795390698,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 146322,
-          "bs_estimate": 5566633198,
-          "bs_estimate_human": "5.57b",
-          "last_updated": 1795390698,
-          "fair_fight": 65.46
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1724860,
-      "fair_fight": 46.66,
-      "bs_estimate": 2793263850,
-      "bs_estimate_human": "2.79b",
-      "bss_public": 103650,
-      "last_updated": 1794607231,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 103650,
-          "bs_estimate": 2793263850,
-          "bs_estimate_human": "2.79b",
-          "last_updated": 1794607231,
-          "fair_fight": 46.66
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1760946,
-      "fair_fight": 41.16,
-      "bs_estimate": 2160780068,
-      "bs_estimate_human": "2.16b",
-      "bss_public": 91163,
-      "last_updated": 1795194685,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 91163,
-          "bs_estimate": 2160780068,
-          "bs_estimate_human": "2.16b",
-          "last_updated": 1795194685,
-          "fair_fight": 41.16
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1853324,
-      "fair_fight": 61.9,
-      "bs_estimate": 4968605492,
-      "bs_estimate_human": "4.97b",
-      "bss_public": 138239,
-      "last_updated": 1794104411,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 138239,
-          "bs_estimate": 4968605492,
-          "bs_estimate_human": "4.97b",
-          "last_updated": 1794104411,
-          "fair_fight": 61.9
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1858750,
-      "fair_fight": 59.35,
-      "bs_estimate": 4561662781,
-      "bs_estimate_human": "4.56b",
-      "bss_public": 132457,
-      "last_updated": 1794103654,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 132457,
-          "bs_estimate": 4561662781,
-          "bs_estimate_human": "4.56b",
-          "last_updated": 1794103654,
-          "fair_fight": 59.35
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1895390,
-      "fair_fight": 95.75,
-      "bs_estimate": 12027333823,
-      "bs_estimate_human": "12b",
-      "bss_public": 215079,
-      "last_updated": 1793486190,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 215079,
-          "bs_estimate": 12027333823,
-          "bs_estimate_human": "12b",
-          "last_updated": 1793486190,
-          "fair_fight": 95.75
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1990631,
-      "fair_fight": 50.06,
-      "bs_estimate": 3224504529,
-      "bs_estimate_human": "3.22b",
-      "bss_public": 111364,
-      "last_updated": 1795220847,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 111364,
-          "bs_estimate": 3224504529,
-          "bs_estimate_human": "3.22b",
-          "last_updated": 1795220847,
-          "fair_fight": 50.06
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2018938,
-      "fair_fight": 60.85,
-      "bs_estimate": 4798287208,
-      "bs_estimate_human": "4.8b",
-      "bss_public": 135849,
-      "last_updated": 1795196462,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 135849,
-          "bs_estimate": 4798287208,
-          "bs_estimate_human": "4.8b",
-          "last_updated": 1795196462,
-          "fair_fight": 60.85
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2021373,
-      "fair_fight": 82.02,
-      "bs_estimate": 8794237808,
-      "bs_estimate_human": "8.79b",
-      "bss_public": 183913,
-      "last_updated": 1795195169,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 183913,
-          "bs_estimate": 8794237808,
-          "bs_estimate_human": "8.79b",
-          "last_updated": 1795195169,
-          "fair_fight": 82.02
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2081393,
-      "fair_fight": 42.89,
-      "bs_estimate": 2350157024,
-      "bs_estimate_human": "2.35b",
-      "bss_public": 95074,
-      "last_updated": 1794102188,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 95074,
-          "bs_estimate": 2350157024,
-          "bs_estimate_human": "2.35b",
-          "last_updated": 1794102188,
-          "fair_fight": 42.89
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2089347,
-      "fair_fight": 45.77,
-      "bs_estimate": 2685450794,
-      "bs_estimate_human": "2.69b",
-      "bss_public": 101630,
-      "last_updated": 1795552481,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 101630,
-          "bs_estimate": 2685450794,
-          "bs_estimate_human": "2.69b",
-          "last_updated": 1795552481,
-          "fair_fight": 45.77
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2151656,
-      "fair_fight": 104.48,
-      "bs_estimate": 14345671867,
-      "bs_estimate_human": "14.3b",
-      "bss_public": 234895,
-      "last_updated": 1795271599,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 234895,
-          "bs_estimate": 14345671867,
-          "bs_estimate_human": "14.3b",
-          "last_updated": 1795271599,
-          "fair_fight": 104.48
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2199593,
-      "fair_fight": 95.8,
-      "bs_estimate": 12037849182,
-      "bs_estimate_human": "12b",
-      "bss_public": 215173,
-      "last_updated": 1795293092,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 215173,
-          "bs_estimate": 12037849182,
-          "bs_estimate_human": "12b",
-          "last_updated": 1795293092,
-          "fair_fight": 95.8
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2223621,
-      "fair_fight": 68.2,
-      "bs_estimate": 6049797416,
-      "bs_estimate_human": "6.05b",
-      "bss_public": 152540,
-      "last_updated": 1794104576,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 152540,
-          "bs_estimate": 6049797416,
-          "bs_estimate_human": "6.05b",
-          "last_updated": 1794104576,
-          "fair_fight": 68.2
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2223796,
-      "fair_fight": 70.3,
-      "bs_estimate": 6433827985,
-      "bs_estimate_human": "6.43b",
-      "bss_public": 157307,
-      "last_updated": 1794105565,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 157307,
-          "bs_estimate": 6433827985,
-          "bs_estimate_human": "6.43b",
-          "last_updated": 1794105565,
-          "fair_fight": 70.3
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2256379,
-      "fair_fight": 64.7,
-      "bs_estimate": 5436005647,
-      "bs_estimate_human": "5.44b",
-      "bss_public": 144595,
-      "last_updated": 1794105426,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 144595,
-          "bs_estimate": 5436005647,
-          "bs_estimate_human": "5.44b",
-          "last_updated": 1794105426,
-          "fair_fight": 64.7
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2258981,
-      "fair_fight": 62.9,
-      "bs_estimate": 5132391940,
-      "bs_estimate_human": "5.13b",
-      "bss_public": 140499,
-      "last_updated": 1794103134,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 140499,
-          "bs_estimate": 5132391940,
-          "bs_estimate_human": "5.13b",
-          "last_updated": 1794103134,
-          "fair_fight": 62.9
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2438756,
-      "fair_fight": 73.67,
-      "bs_estimate": 7075325756,
-      "bs_estimate_human": "7.08b",
-      "bss_public": 164963,
-      "last_updated": 1794603552,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 164963,
-          "bs_estimate": 7075325756,
-          "bs_estimate_human": "7.08b",
-          "last_updated": 1794603552,
-          "fair_fight": 73.67
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2455549,
-      "fair_fight": 83.01,
-      "bs_estimate": 9009280255,
-      "bs_estimate_human": "9.01b",
-      "bss_public": 186148,
-      "last_updated": 1795223689,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 186148,
-          "bs_estimate": 9009280255,
-          "bs_estimate_human": "9.01b",
-          "last_updated": 1795223689,
-          "fair_fight": 83.01
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2489114,
-      "fair_fight": 74.2,
-      "bs_estimate": 7177427452,
-      "bs_estimate_human": "7.18b",
-      "bss_public": 166149,
-      "last_updated": 1794611798,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 166149,
-          "bs_estimate": 7177427452,
-          "bs_estimate_human": "7.18b",
-          "last_updated": 1794611798,
-          "fair_fight": 74.2
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2490179,
-      "fair_fight": 71.52,
-      "bs_estimate": 6661159400,
-      "bs_estimate_human": "6.66b",
-      "bss_public": 160062,
-      "last_updated": 1794102288,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 160062,
-          "bs_estimate": 6661159400,
-          "bs_estimate_human": "6.66b",
-          "last_updated": 1794102288,
-          "fair_fight": 71.52
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2500157,
-      "fair_fight": 94.22,
-      "bs_estimate": 11641825732,
+      "player_id": 1444709,
+      "fair_fight": 92.42,
+      "bs_estimate": 11602686551,
       "bs_estimate_human": "11.6b",
-      "bss_public": 211604,
-      "last_updated": 1795202445,
+      "bss_public": 211248,
+      "last_updated": 1795208049,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 211604,
-          "bs_estimate": 11641825732,
+          "bss_public": 211248,
+          "bs_estimate": 11602686551,
           "bs_estimate_human": "11.6b",
-          "last_updated": 1795202445,
-          "fair_fight": 94.22
+          "last_updated": 1795208049,
+          "fair_fight": 92.42
         },
         "premium": null,
         "spies": null
@@ -895,22 +412,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2501003,
-      "fair_fight": 60.13,
-      "bs_estimate": 4683483427,
-      "bs_estimate_human": "4.68b",
-      "bss_public": 134214,
-      "last_updated": 1794596489,
+      "player_id": 1474127,
+      "fair_fight": 96.07,
+      "bs_estimate": 12548675225,
+      "bs_estimate_human": "12.5b",
+      "bss_public": 219691,
+      "last_updated": 1774698171,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 134214,
-          "bs_estimate": 4683483427,
-          "bs_estimate_human": "4.68b",
-          "last_updated": 1794596489,
-          "fair_fight": 60.13
+          "bss_public": 219691,
+          "bs_estimate": 12548675225,
+          "bs_estimate_human": "12.5b",
+          "last_updated": 1774698171,
+          "fair_fight": 96.07
         },
         "premium": null,
         "spies": null
@@ -918,22 +435,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2516215,
-      "fair_fight": 81.19,
-      "bs_estimate": 8613943604,
-      "bs_estimate_human": "8.61b",
-      "bss_public": 182018,
-      "last_updated": 1794760889,
+      "player_id": 1510187,
+      "fair_fight": 14.64,
+      "bs_estimate": 258312704,
+      "bs_estimate_human": "258m",
+      "bss_public": 31520,
+      "last_updated": 1795864093,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 182018,
-          "bs_estimate": 8613943604,
-          "bs_estimate_human": "8.61b",
-          "last_updated": 1794760889,
-          "fair_fight": 81.19
+          "bss_public": 31520,
+          "bs_estimate": 258312704,
+          "bs_estimate_human": "258m",
+          "last_updated": 1795864093,
+          "fair_fight": 14.64
         },
         "premium": null,
         "spies": null
@@ -941,22 +458,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2525746,
-      "fair_fight": 63.35,
-      "bs_estimate": 5208139826,
-      "bs_estimate_human": "5.21b",
-      "bss_public": 141532,
-      "last_updated": 1794661091,
+      "player_id": 1510568,
+      "fair_fight": 76.28,
+      "bs_estimate": 7867055743,
+      "bs_estimate_human": "7.87b",
+      "bss_public": 173948,
+      "last_updated": 1795221379,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 141532,
-          "bs_estimate": 5208139826,
-          "bs_estimate_human": "5.21b",
-          "last_updated": 1794661091,
-          "fair_fight": 63.35
+          "bss_public": 173948,
+          "bs_estimate": 7867055743,
+          "bs_estimate_human": "7.87b",
+          "last_updated": 1795221379,
+          "fair_fight": 76.28
         },
         "premium": null,
         "spies": null
@@ -964,22 +481,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2531768,
-      "fair_fight": 85.89,
-      "bs_estimate": 9654254588,
-      "bs_estimate_human": "9.65b",
-      "bss_public": 192696,
-      "last_updated": 1787321936,
+      "player_id": 1609411,
+      "fair_fight": 40.64,
+      "bs_estimate": 2181259818,
+      "bs_estimate_human": "2.18b",
+      "bss_public": 91594,
+      "last_updated": 1795878184,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 192696,
-          "bs_estimate": 9654254588,
-          "bs_estimate_human": "9.65b",
-          "last_updated": 1787321936,
-          "fair_fight": 85.89
+          "bss_public": 91594,
+          "bs_estimate": 2181259818,
+          "bs_estimate_human": "2.18b",
+          "last_updated": 1795878184,
+          "fair_fight": 40.64
         },
         "premium": null,
         "spies": null
@@ -987,22 +504,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2572648,
-      "fair_fight": 65.4,
-      "bs_estimate": 5556138083,
-      "bs_estimate_human": "5.56b",
-      "bss_public": 146184,
-      "last_updated": 1794104232,
+      "player_id": 1632484,
+      "fair_fight": 78.1,
+      "bs_estimate": 8251637212,
+      "bs_estimate_human": "8.25b",
+      "bss_public": 178149,
+      "last_updated": 1795884381,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 146184,
-          "bs_estimate": 5556138083,
-          "bs_estimate_human": "5.56b",
-          "last_updated": 1794104232,
-          "fair_fight": 65.4
+          "bss_public": 178149,
+          "bs_estimate": 8251637212,
+          "bs_estimate_human": "8.25b",
+          "last_updated": 1795884381,
+          "fair_fight": 78.1
         },
         "premium": null,
         "spies": null
@@ -1010,22 +527,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2580106,
-      "fair_fight": 76.61,
-      "bs_estimate": 7658068830,
-      "bs_estimate_human": "7.66b",
-      "bss_public": 171622,
-      "last_updated": 1794104080,
+      "player_id": 1642736,
+      "fair_fight": 34.83,
+      "bs_estimate": 1588539479,
+      "bs_estimate_human": "1.59b",
+      "bss_public": 78165,
+      "last_updated": 1795874228,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 171622,
-          "bs_estimate": 7658068830,
-          "bs_estimate_human": "7.66b",
-          "last_updated": 1794104080,
-          "fair_fight": 76.61
+          "bss_public": 78165,
+          "bs_estimate": 1588539479,
+          "bs_estimate_human": "1.59b",
+          "last_updated": 1795874228,
+          "fair_fight": 34.83
         },
         "premium": null,
         "spies": null
@@ -1033,228 +550,44 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2583892,
-      "fair_fight": 73.52,
-      "bs_estimate": 7045933544,
-      "bs_estimate_human": "7.05b",
-      "bss_public": 164620,
-      "last_updated": 1795222346,
+      "player_id": 1649810,
+      "fair_fight": 45.96,
+      "bs_estimate": 2806484467,
+      "bs_estimate_human": "2.81b",
+      "bss_public": 103895,
+      "last_updated": 1795855470,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 164620,
-          "bs_estimate": 7045933544,
-          "bs_estimate_human": "7.05b",
-          "last_updated": 1795222346,
-          "fair_fight": 73.52
+          "bss_public": 103895,
+          "bs_estimate": 2806484467,
+          "bs_estimate_human": "2.81b",
+          "last_updated": 1795855470,
+          "fair_fight": 45.96
         },
         "premium": null,
         "spies": null
       },
-      "premium_insights_available": true
+      "premium_insights_available": false
     },
     {
-      "player_id": 2618603,
-      "fair_fight": 38.69,
-      "bs_estimate": 1902844164,
-      "bs_estimate_human": "1.9b",
-      "bss_public": 85549,
-      "last_updated": 1795480544,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 85549,
-          "bs_estimate": 1902844164,
-          "bs_estimate_human": "1.9b",
-          "last_updated": 1795480544,
-          "fair_fight": 38.69
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2620232,
-      "fair_fight": 59.19,
-      "bs_estimate": 4536007595,
-      "bs_estimate_human": "4.54b",
-      "bss_public": 132084,
-      "last_updated": 1794603755,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 132084,
-          "bs_estimate": 4536007595,
-          "bs_estimate_human": "4.54b",
-          "last_updated": 1794603755,
-          "fair_fight": 59.19
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2630993,
-      "fair_fight": 45.62,
-      "bs_estimate": 2667301987,
-      "bs_estimate_human": "2.67b",
-      "bss_public": 101286,
-      "last_updated": 1793468701,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 101286,
-          "bs_estimate": 2667301987,
-          "bs_estimate_human": "2.67b",
-          "last_updated": 1793468701,
-          "fair_fight": 45.62
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2633708,
-      "fair_fight": 71.1,
-      "bs_estimate": 6582323422,
-      "bs_estimate_human": "6.58b",
-      "bss_public": 159112,
-      "last_updated": 1795546027,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 159112,
-          "bs_estimate": 6582323422,
-          "bs_estimate_human": "6.58b",
-          "last_updated": 1795546027,
-          "fair_fight": 71.1
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2659296,
-      "fair_fight": 48.5,
-      "bs_estimate": 3022651758,
-      "bs_estimate_human": "3.02b",
-      "bss_public": 107822,
-      "last_updated": 1795214002,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 107822,
-          "bs_estimate": 3022651758,
-          "bs_estimate_human": "3.02b",
-          "last_updated": 1795214002,
-          "fair_fight": 48.5
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2733043,
-      "fair_fight": 62.21,
-      "bs_estimate": 5019846650,
-      "bs_estimate_human": "5.02b",
-      "bss_public": 138950,
-      "last_updated": 1795293249,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 138950,
-          "bs_estimate": 5019846650,
-          "bs_estimate_human": "5.02b",
-          "last_updated": 1795293249,
-          "fair_fight": 62.21
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2733604,
-      "fair_fight": 67.64,
-      "bs_estimate": 5949636676,
-      "bs_estimate_human": "5.95b",
-      "bss_public": 151272,
-      "last_updated": 1794607243,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 151272,
-          "bs_estimate": 5949636676,
-          "bs_estimate_human": "5.95b",
-          "last_updated": 1794607243,
-          "fair_fight": 67.64
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2767810,
-      "fair_fight": 64.35,
-      "bs_estimate": 5376469176,
-      "bs_estimate_human": "5.38b",
-      "bss_public": 143801,
-      "last_updated": 1794103909,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 143801,
-          "bs_estimate": 5376469176,
-          "bs_estimate_human": "5.38b",
-          "last_updated": 1794103909,
-          "fair_fight": 64.35
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2800121,
+      "player_id": 1703160,
       "fair_fight": 49.72,
-      "bs_estimate": 3180298577,
-      "bs_estimate_human": "3.18b",
-      "bss_public": 110598,
-      "last_updated": 1795205535,
+      "bs_estimate": 3295482291,
+      "bs_estimate_human": "3.3b",
+      "bss_public": 112583,
+      "last_updated": 1795878186,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 110598,
-          "bs_estimate": 3180298577,
-          "bs_estimate_human": "3.18b",
-          "last_updated": 1795205535,
+          "bss_public": 112583,
+          "bs_estimate": 3295482291,
+          "bs_estimate_human": "3.3b",
+          "last_updated": 1795878186,
           "fair_fight": 49.72
         },
         "premium": null,
@@ -1263,22 +596,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2826034,
-      "fair_fight": 60.95,
-      "bs_estimate": 4813982431,
-      "bs_estimate_human": "4.81b",
-      "bss_public": 136071,
-      "last_updated": 1794060229,
+      "player_id": 1746371,
+      "fair_fight": 66.77,
+      "bs_estimate": 6005222218,
+      "bs_estimate_human": "6.01b",
+      "bss_public": 151977,
+      "last_updated": 1795236640,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 136071,
-          "bs_estimate": 4813982431,
-          "bs_estimate_human": "4.81b",
-          "last_updated": 1794060229,
-          "fair_fight": 60.95
+          "bss_public": 151977,
+          "bs_estimate": 6005222218,
+          "bs_estimate_human": "6.01b",
+          "last_updated": 1795236640,
+          "fair_fight": 66.77
         },
         "premium": null,
         "spies": null
@@ -1286,666 +619,45 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 2828252,
-      "fair_fight": 46.58,
-      "bs_estimate": 2782978817,
-      "bs_estimate_human": "2.78b",
-      "bss_public": 103459,
-      "last_updated": 1794603797,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 103459,
-          "bs_estimate": 2782978817,
-          "bs_estimate_human": "2.78b",
-          "last_updated": 1794603797,
-          "fair_fight": 46.58
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2831898,
-      "fair_fight": 65.75,
-      "bs_estimate": 5616734875,
-      "bs_estimate_human": "5.62b",
-      "bss_public": 146979,
-      "last_updated": 1794105086,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 146979,
-          "bs_estimate": 5616734875,
-          "bs_estimate_human": "5.62b",
-          "last_updated": 1794105086,
-          "fair_fight": 65.75
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2835519,
-      "fair_fight": 38.24,
-      "bs_estimate": 1857915303,
-      "bs_estimate_human": "1.86b",
-      "bss_public": 84533,
-      "last_updated": 1795404320,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 84533,
-          "bs_estimate": 1857915303,
-          "bs_estimate_human": "1.86b",
-          "last_updated": 1795404320,
-          "fair_fight": 38.24
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2851736,
-      "fair_fight": 46.91,
-      "bs_estimate": 2823311514,
-      "bs_estimate_human": "2.82b",
-      "bss_public": 104206,
-      "last_updated": 1795210805,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 104206,
-          "bs_estimate": 2823311514,
-          "bs_estimate_human": "2.82b",
-          "last_updated": 1795210805,
-          "fair_fight": 46.91
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2882535,
-      "fair_fight": 58.08,
-      "bs_estimate": 4365114828,
-      "bs_estimate_human": "4.37b",
-      "bss_public": 129572,
-      "last_updated": 1795202586,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 129572,
-          "bs_estimate": 4365114828,
-          "bs_estimate_human": "4.37b",
-          "last_updated": 1795202586,
-          "fair_fight": 58.08
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2885877,
-      "fair_fight": 49.83,
-      "bs_estimate": 3194692567,
-      "bs_estimate_human": "3.19b",
-      "bss_public": 110848,
-      "last_updated": 1794607168,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 110848,
-          "bs_estimate": 3194692567,
-          "bs_estimate_human": "3.19b",
-          "last_updated": 1794607168,
-          "fair_fight": 49.83
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2887341,
-      "fair_fight": 51.04,
-      "bs_estimate": 3354698906,
-      "bs_estimate_human": "3.35b",
-      "bss_public": 113590,
-      "last_updated": 1795538253,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 113590,
-          "bs_estimate": 3354698906,
-          "bs_estimate_human": "3.35b",
-          "last_updated": 1795538253,
-          "fair_fight": 51.04
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2899564,
-      "fair_fight": 50.06,
-      "bs_estimate": 3224041272,
-      "bs_estimate_human": "3.22b",
-      "bss_public": 111356,
-      "last_updated": 1794158672,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 111356,
-          "bs_estimate": 3224041272,
-          "bs_estimate_human": "3.22b",
-          "last_updated": 1794158672,
-          "fair_fight": 50.06
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": false
-    },
-    {
-      "player_id": 2900769,
-      "fair_fight": 60.76,
-      "bs_estimate": 4784522006,
-      "bs_estimate_human": "4.78b",
-      "bss_public": 135654,
-      "last_updated": 1794611668,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 135654,
-          "bs_estimate": 4784522006,
-          "bs_estimate_human": "4.78b",
-          "last_updated": 1794611668,
-          "fair_fight": 60.76
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2913217,
-      "fair_fight": 47.24,
-      "bs_estimate": 2864480156,
-      "bs_estimate_human": "2.86b",
-      "bss_public": 104963,
-      "last_updated": 1795167230,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 104963,
-          "bs_estimate": 2864480156,
-          "bs_estimate_human": "2.86b",
-          "last_updated": 1795167230,
-          "fair_fight": 47.24
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2918392,
-      "fair_fight": 59.79,
-      "bs_estimate": 4630800421,
-      "bs_estimate_human": "4.63b",
-      "bss_public": 133457,
-      "last_updated": 1794603794,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 133457,
-          "bs_estimate": 4630800421,
-          "bs_estimate_human": "4.63b",
-          "last_updated": 1794603794,
-          "fair_fight": 59.79
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2924953,
-      "fair_fight": 64.83,
-      "bs_estimate": 5458736558,
-      "bs_estimate_human": "5.46b",
-      "bss_public": 144897,
-      "last_updated": 1794603729,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 144897,
-          "bs_estimate": 5458736558,
-          "bs_estimate_human": "5.46b",
-          "last_updated": 1794603729,
-          "fair_fight": 64.83
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2946047,
-      "fair_fight": 53.89,
-      "bs_estimate": 3747869800,
-      "bs_estimate_human": "3.75b",
-      "bss_public": 120062,
-      "last_updated": 1794611753,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 120062,
-          "bs_estimate": 3747869800,
-          "bs_estimate_human": "3.75b",
-          "last_updated": 1794611753,
-          "fair_fight": 53.89
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2946525,
-      "fair_fight": 49.72,
-      "bs_estimate": 3179665988,
-      "bs_estimate_human": "3.18b",
-      "bss_public": 110587,
-      "last_updated": 1795577836,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 110587,
-          "bs_estimate": 3179665988,
-          "bs_estimate_human": "3.18b",
-          "last_updated": 1795577836,
-          "fair_fight": 49.72
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2955596,
-      "fair_fight": 46.15,
-      "bs_estimate": 2730452526,
-      "bs_estimate_human": "2.73b",
-      "bss_public": 102478,
-      "last_updated": 1795596939,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 102478,
-          "bs_estimate": 2730452526,
-          "bs_estimate_human": "2.73b",
-          "last_updated": 1795596939,
-          "fair_fight": 46.15
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2995674,
-      "fair_fight": 40.79,
-      "bs_estimate": 2120814763,
-      "bs_estimate_human": "2.12b",
-      "bss_public": 90316,
-      "last_updated": 1795613666,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 90316,
-          "bs_estimate": 2120814763,
-          "bs_estimate_human": "2.12b",
-          "last_updated": 1795613666,
-          "fair_fight": 40.79
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3014198,
-      "fair_fight": 50.33,
-      "bs_estimate": 3259867710,
-      "bs_estimate_human": "3.26b",
-      "bss_public": 111973,
-      "last_updated": 1794607210,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 111973,
-          "bs_estimate": 3259867710,
-          "bs_estimate_human": "3.26b",
-          "last_updated": 1794607210,
-          "fair_fight": 50.33
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3022000,
-      "fair_fight": 40.29,
-      "bs_estimate": 2068216208,
-      "bs_estimate_human": "2.07b",
-      "bss_public": 89189,
-      "last_updated": 1795217339,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 89189,
-          "bs_estimate": 2068216208,
-          "bs_estimate_human": "2.07b",
-          "last_updated": 1795217339,
-          "fair_fight": 40.29
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3035910,
-      "fair_fight": 41.89,
-      "bs_estimate": 2240333232,
-      "bs_estimate_human": "2.24b",
-      "bss_public": 92826,
-      "last_updated": 1794582069,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 92826,
-          "bs_estimate": 2240333232,
-          "bs_estimate_human": "2.24b",
-          "last_updated": 1794582069,
-          "fair_fight": 41.89
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3049709,
-      "fair_fight": 53.87,
-      "bs_estimate": 3744000000,
-      "bs_estimate_human": "3.74b",
-      "bss_public": 120000,
-      "last_updated": 1795194834,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 120000,
-          "bs_estimate": 3744000000,
-          "bs_estimate_human": "3.74b",
-          "last_updated": 1795194834,
-          "fair_fight": 53.87
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3131348,
-      "fair_fight": 26.28,
-      "bs_estimate": 856189939,
-      "bs_estimate_human": "856m",
-      "bss_public": 57385,
-      "last_updated": 1795214132,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 57385,
-          "bs_estimate": 856189939,
-          "bs_estimate_human": "856m",
-          "last_updated": 1795214132,
-          "fair_fight": 26.28
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3143892,
-      "fair_fight": 35.32,
-      "bs_estimate": 1577705585,
-      "bs_estimate_human": "1.58b",
-      "bss_public": 77898,
-      "last_updated": 1795608428,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 77898,
-          "bs_estimate": 1577705585,
-          "bs_estimate_human": "1.58b",
-          "last_updated": 1795608428,
-          "fair_fight": 35.32
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3151011,
-      "fair_fight": 44.83,
-      "bs_estimate": 2573030304,
-      "bs_estimate_human": "2.57b",
-      "bss_public": 99480,
-      "last_updated": 1795220849,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 99480,
-          "bs_estimate": 2573030304,
-          "bs_estimate_human": "2.57b",
-          "last_updated": 1795220849,
-          "fair_fight": 44.83
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3157726,
-      "fair_fight": 43.58,
-      "bs_estimate": 2429220456,
-      "bs_estimate_human": "2.43b",
-      "bss_public": 96660,
-      "last_updated": 1795367934,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 96660,
-          "bs_estimate": 2429220456,
-          "bs_estimate_human": "2.43b",
-          "last_updated": 1795367934,
-          "fair_fight": 43.58
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3181658,
-      "fair_fight": 31.27,
-      "bs_estimate": 1227190849,
-      "bs_estimate_human": "1.23b",
-      "bss_public": 68702,
-      "last_updated": 1795226826,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 68702,
-          "bs_estimate": 1227190849,
-          "bs_estimate_human": "1.23b",
-          "last_updated": 1795226826,
-          "fair_fight": 31.27
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": false
-    },
-    {
-      "player_id": 3213257,
-      "fair_fight": 50.08,
-      "bs_estimate": 3226589600,
-      "bs_estimate_human": "3.23b",
-      "bss_public": 111400,
-      "last_updated": 1794611711,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 111400,
-          "bs_estimate": 3226589600,
-          "bs_estimate_human": "3.23b",
-          "last_updated": 1794611711,
-          "fair_fight": 50.08
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3270683,
-      "fair_fight": 32.37,
-      "bs_estimate": 1318054400,
-      "bs_estimate_human": "1.32b",
-      "bss_public": 71200,
-      "last_updated": 1794603486,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 71200,
-          "bs_estimate": 1318054400,
-          "bs_estimate_human": "1.32b",
-          "last_updated": 1794603486,
-          "fair_fight": 32.37
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3283862,
-      "fair_fight": 37.04,
-      "bs_estimate": 1740275412,
-      "bs_estimate_human": "1.74b",
-      "bss_public": 81813,
-      "last_updated": 1794746596,
-      "source": "bss",
-      "distribution": null,
-      "spies": [],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 81813,
-          "bs_estimate": 1740275412,
-          "bs_estimate_human": "1.74b",
-          "last_updated": 1794746596,
-          "fair_fight": 37.04
-        },
-        "premium": null,
-        "spies": null
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3288946,
-      "fair_fight": 41.23,
-      "bs_estimate": 2168086567,
+      "player_id": 1861611,
+      "fair_fight": 40.53,
+      "bs_estimate": 2169891367,
       "bs_estimate_human": "2.17b",
-      "bss_public": 91317,
-      "last_updated": 1794609650,
+      "bss_public": 91355,
+      "last_updated": 1795803635,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 91317,
-          "bs_estimate": 2168086567,
+          "bss_public": 91355,
+          "bs_estimate": 2169891367,
           "bs_estimate_human": "2.17b",
-          "last_updated": 1794609650,
-          "fair_fight": 41.23
+          "last_updated": 1795803635,
+          "fair_fight": 40.53
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 1873617,
+      "fair_fight": 59.82,
+      "bs_estimate": 4803233386,
+      "bs_estimate_human": "4.8b",
+      "bss_public": 135919,
+      "last_updated": 1795803178,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 135919,
+          "bs_estimate": 4803233386,
+          "bs_estimate_human": "4.8b",
+          "last_updated": 1795803178,
+          "fair_fight": 59.82
         },
         "premium": null,
         "spies": null
@@ -1953,22 +665,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3308221,
-      "fair_fight": 35.06,
-      "bs_estimate": 1553977386,
-      "bs_estimate_human": "1.55b",
-      "bss_public": 77310,
-      "last_updated": 1795200148,
+      "player_id": 1894400,
+      "fair_fight": 35.56,
+      "bs_estimate": 1657807372,
+      "bs_estimate_human": "1.66b",
+      "bss_public": 79851,
+      "last_updated": 1795876220,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 77310,
-          "bs_estimate": 1553977386,
-          "bs_estimate_human": "1.55b",
-          "last_updated": 1795200148,
-          "fair_fight": 35.06
+          "bss_public": 79851,
+          "bs_estimate": 1657807372,
+          "bs_estimate_human": "1.66b",
+          "last_updated": 1795876220,
+          "fair_fight": 35.56
         },
         "premium": null,
         "spies": null
@@ -1976,22 +688,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3335309,
-      "fair_fight": 34.05,
-      "bs_estimate": 1463124067,
-      "bs_estimate_human": "1.46b",
-      "bss_public": 75016,
-      "last_updated": 1794602213,
+      "player_id": 1999292,
+      "fair_fight": 46.27,
+      "bs_estimate": 2844864778,
+      "bs_estimate_human": "2.84b",
+      "bss_public": 104603,
+      "last_updated": 1795877323,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 75016,
-          "bs_estimate": 1463124067,
-          "bs_estimate_human": "1.46b",
-          "last_updated": 1794602213,
-          "fair_fight": 34.05
+          "bss_public": 104603,
+          "bs_estimate": 2844864778,
+          "bs_estimate_human": "2.84b",
+          "last_updated": 1795877323,
+          "fair_fight": 46.27
         },
         "premium": null,
         "spies": null
@@ -1999,22 +711,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3396212,
-      "fair_fight": 46.16,
-      "bs_estimate": 2732104721,
-      "bs_estimate_human": "2.73b",
-      "bss_public": 102509,
-      "last_updated": 1795584206,
+      "player_id": 2008729,
+      "fair_fight": 65.7,
+      "bs_estimate": 5811531450,
+      "bs_estimate_human": "5.81b",
+      "bss_public": 149506,
+      "last_updated": 1795230368,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 102509,
-          "bs_estimate": 2732104721,
-          "bs_estimate_human": "2.73b",
-          "last_updated": 1795584206,
-          "fair_fight": 46.16
+          "bss_public": 149506,
+          "bs_estimate": 5811531450,
+          "bs_estimate_human": "5.81b",
+          "last_updated": 1795230368,
+          "fair_fight": 65.7
         },
         "premium": null,
         "spies": null
@@ -2022,22 +734,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3600251,
-      "fair_fight": 41.57,
-      "bs_estimate": 2205091369,
-      "bs_estimate_human": "2.21b",
-      "bss_public": 92093,
-      "last_updated": 1795016131,
+      "player_id": 2014763,
+      "fair_fight": 55.97,
+      "bs_estimate": 4195455379,
+      "bs_estimate_human": "4.2b",
+      "bss_public": 127029,
+      "last_updated": 1795205261,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 92093,
-          "bs_estimate": 2205091369,
-          "bs_estimate_human": "2.21b",
-          "last_updated": 1795016131,
-          "fair_fight": 41.57
+          "bss_public": 127029,
+          "bs_estimate": 4195455379,
+          "bs_estimate_human": "4.2b",
+          "last_updated": 1795205261,
+          "fair_fight": 55.97
         },
         "premium": null,
         "spies": null
@@ -2045,22 +757,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3652991,
-      "fair_fight": 20.79,
-      "bs_estimate": 524466168,
-      "bs_estimate_human": "524m",
-      "bss_public": 44913,
-      "last_updated": 1794102123,
+      "player_id": 2089824,
+      "fair_fight": 56.61,
+      "bs_estimate": 4292784090,
+      "bs_estimate_human": "4.29b",
+      "bss_public": 128494,
+      "last_updated": 1795281587,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 44913,
-          "bs_estimate": 524466168,
-          "bs_estimate_human": "524m",
-          "last_updated": 1794102123,
-          "fair_fight": 20.79
+          "bss_public": 128494,
+          "bs_estimate": 4292784090,
+          "bs_estimate_human": "4.29b",
+          "last_updated": 1795281587,
+          "fair_fight": 56.61
         },
         "premium": null,
         "spies": null
@@ -2068,22 +780,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3707096,
-      "fair_fight": 32.82,
-      "bs_estimate": 1356352278,
-      "bs_estimate_human": "1.36b",
-      "bss_public": 72227,
-      "last_updated": 1794582044,
+      "player_id": 2110891,
+      "fair_fight": 61.46,
+      "bs_estimate": 5074546627,
+      "bs_estimate_human": "5.07b",
+      "bss_public": 139705,
+      "last_updated": 1795872834,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 72227,
-          "bs_estimate": 1356352278,
-          "bs_estimate_human": "1.36b",
-          "last_updated": 1794582044,
-          "fair_fight": 32.82
+          "bss_public": 139705,
+          "bs_estimate": 5074546627,
+          "bs_estimate_human": "5.07b",
+          "last_updated": 1795872834,
+          "fair_fight": 61.46
         },
         "premium": null,
         "spies": null
@@ -2091,22 +803,22 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3728561,
-      "fair_fight": 30.28,
-      "bs_estimate": 1148436776,
-      "bs_estimate_human": "1.15b",
-      "bss_public": 66461,
-      "last_updated": 1794607598,
+      "player_id": 2118997,
+      "fair_fight": 68.45,
+      "bs_estimate": 6316818794,
+      "bs_estimate_human": "6.32b",
+      "bss_public": 155870,
+      "last_updated": 1795821168,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 66461,
-          "bs_estimate": 1148436776,
-          "bs_estimate_human": "1.15b",
-          "last_updated": 1794607598,
-          "fair_fight": 30.28
+          "bss_public": 155870,
+          "bs_estimate": 6316818794,
+          "bs_estimate_human": "6.32b",
+          "last_updated": 1795821168,
+          "fair_fight": 68.45
         },
         "premium": null,
         "spies": null
@@ -2114,27 +826,878 @@
       "premium_insights_available": true
     },
     {
-      "player_id": 3853496,
-      "fair_fight": 20.75,
-      "bs_estimate": 522343038,
-      "bs_estimate_human": "522m",
-      "bss_public": 44822,
-      "last_updated": 1794611735,
+      "player_id": 2131856,
+      "fair_fight": 139.39,
+      "bs_estimate": 26589067466,
+      "bs_estimate_human": "26.6b",
+      "bss_public": 319790,
+      "last_updated": 1795878346,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 44822,
-          "bs_estimate": 522343038,
-          "bs_estimate_human": "522m",
-          "last_updated": 1794611735,
-          "fair_fight": 20.75
+          "bss_public": 319790,
+          "bs_estimate": 26589067466,
+          "bs_estimate_human": "26.6b",
+          "last_updated": 1795878346,
+          "fair_fight": 139.39
         },
         "premium": null,
         "spies": null
       },
       "premium_insights_available": true
+    },
+    {
+      "player_id": 2161353,
+      "fair_fight": 59.8,
+      "bs_estimate": 4799276240,
+      "bs_estimate_human": "4.8b",
+      "bss_public": 135863,
+      "last_updated": 1795222293,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 135863,
+          "bs_estimate": 4799276240,
+          "bs_estimate_human": "4.8b",
+          "last_updated": 1795222293,
+          "fair_fight": 59.8
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2219704,
+      "fair_fight": 73.42,
+      "bs_estimate": 7281043728,
+      "bs_estimate_human": "7.28b",
+      "bss_public": 167344,
+      "last_updated": 1794073950,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 167344,
+          "bs_estimate": 7281043728,
+          "bs_estimate_human": "7.28b",
+          "last_updated": 1794073950,
+          "fair_fight": 73.42
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2260681,
+      "fair_fight": 48.32,
+      "bs_estimate": 3108361256,
+      "bs_estimate_human": "3.11b",
+      "bss_public": 109340,
+      "last_updated": 1795877344,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 109340,
+          "bs_estimate": 3108361256,
+          "bs_estimate_human": "3.11b",
+          "last_updated": 1795877344,
+          "fair_fight": 48.32
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2355530,
+      "fair_fight": 58.01,
+      "bs_estimate": 4512205664,
+      "bs_estimate_human": "4.51b",
+      "bss_public": 131737,
+      "last_updated": 1795254467,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 131737,
+          "bs_estimate": 4512205664,
+          "bs_estimate_human": "4.51b",
+          "last_updated": 1795254467,
+          "fair_fight": 58.01
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2427191,
+      "fair_fight": 31.48,
+      "bs_estimate": 1289919825,
+      "bs_estimate_human": "1.29b",
+      "bss_public": 70436,
+      "last_updated": 1795893944,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 70436,
+          "bs_estimate": 1289919825,
+          "bs_estimate_human": "1.29b",
+          "last_updated": 1795893944,
+          "fair_fight": 31.48
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2460687,
+      "fair_fight": 23.68,
+      "bs_estimate": 714224614,
+      "bs_estimate_human": "714m",
+      "bss_public": 52412,
+      "last_updated": 1795878552,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 52412,
+          "bs_estimate": 714224614,
+          "bs_estimate_human": "714m",
+          "last_updated": 1795878552,
+          "fair_fight": 23.68
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2463665,
+      "fair_fight": 47.51,
+      "bs_estimate": 3003283550,
+      "bs_estimate_human": "3b",
+      "bss_public": 107476,
+      "last_updated": 1795842984,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 107476,
+          "bs_estimate": 3003283550,
+          "bs_estimate_human": "3b",
+          "last_updated": 1795842984,
+          "fair_fight": 47.51
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2585727,
+      "fair_fight": 43.98,
+      "bs_estimate": 2564863518,
+      "bs_estimate_human": "2.56b",
+      "bss_public": 99322,
+      "last_updated": 1795280645,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 99322,
+          "bs_estimate": 2564863518,
+          "bs_estimate_human": "2.56b",
+          "last_updated": 1795280645,
+          "fair_fight": 43.98
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2590481,
+      "fair_fight": 39.47,
+      "bs_estimate": 2055019516,
+      "bs_estimate_human": "2.06b",
+      "bss_public": 88904,
+      "last_updated": 1795281534,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 88904,
+          "bs_estimate": 2055019516,
+          "bs_estimate_human": "2.06b",
+          "last_updated": 1795281534,
+          "fair_fight": 39.47
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2758602,
+      "fair_fight": 49,
+      "bs_estimate": 3198959422,
+      "bs_estimate_human": "3.2b",
+      "bss_public": 110922,
+      "last_updated": 1795873237,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 110922,
+          "bs_estimate": 3198959422,
+          "bs_estimate_human": "3.2b",
+          "last_updated": 1795873237,
+          "fair_fight": 49
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2772175,
+      "fair_fight": 60.55,
+      "bs_estimate": 4922562946,
+      "bs_estimate_human": "4.92b",
+      "bss_public": 137597,
+      "last_updated": 1795828976,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 137597,
+          "bs_estimate": 4922562946,
+          "bs_estimate_human": "4.92b",
+          "last_updated": 1795828976,
+          "fair_fight": 60.55
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2790434,
+      "fair_fight": 33.62,
+      "bs_estimate": 1477671142,
+      "bs_estimate_human": "1.48b",
+      "bss_public": 75388,
+      "last_updated": 1795868084,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 75388,
+          "bs_estimate": 1477671142,
+          "bs_estimate_human": "1.48b",
+          "last_updated": 1795868084,
+          "fair_fight": 33.62
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2799302,
+      "fair_fight": 44.3,
+      "bs_estimate": 2603485167,
+      "bs_estimate_human": "2.6b",
+      "bss_public": 100067,
+      "last_updated": 1795819423,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 100067,
+          "bs_estimate": 2603485167,
+          "bs_estimate_human": "2.6b",
+          "last_updated": 1795819423,
+          "fair_fight": 44.3
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2881506,
+      "fair_fight": 49.08,
+      "bs_estimate": 3208830209,
+      "bs_estimate_human": "3.21b",
+      "bss_public": 111093,
+      "last_updated": 1795813958,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 111093,
+          "bs_estimate": 3208830209,
+          "bs_estimate_human": "3.21b",
+          "last_updated": 1795813958,
+          "fair_fight": 49.08
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3044318,
+      "fair_fight": 19.38,
+      "bs_estimate": 469183104,
+      "bs_estimate_human": "469m",
+      "bss_public": 42480,
+      "last_updated": 1795884708,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 42480,
+          "bs_estimate": 469183104,
+          "bs_estimate_human": "469m",
+          "last_updated": 1795884708,
+          "fair_fight": 19.38
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3143724,
+      "fair_fight": 30.85,
+      "bs_estimate": 1236999030,
+      "bs_estimate_human": "1.24b",
+      "bss_public": 68976,
+      "last_updated": 1795878141,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 68976,
+          "bs_estimate": 1236999030,
+          "bs_estimate_human": "1.24b",
+          "last_updated": 1795878141,
+          "fair_fight": 30.85
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3185610,
+      "fair_fight": 31.04,
+      "bs_estimate": 1252903268,
+      "bs_estimate_human": "1.25b",
+      "bss_public": 69418,
+      "last_updated": 1795871014,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 69418,
+          "bs_estimate": 1252903268,
+          "bs_estimate_human": "1.25b",
+          "last_updated": 1795871014,
+          "fair_fight": 31.04
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3191457,
+      "fair_fight": 35.27,
+      "bs_estimate": 1630062824,
+      "bs_estimate_human": "1.63b",
+      "bss_public": 79180,
+      "last_updated": 1795282521,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 79180,
+          "bs_estimate": 1630062824,
+          "bs_estimate_human": "1.63b",
+          "last_updated": 1795282521,
+          "fair_fight": 35.27
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3484230,
+      "fair_fight": 20.71,
+      "bs_estimate": 539567087,
+      "bs_estimate_human": "540m",
+      "bss_public": 45555,
+      "last_updated": 1795868021,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 45555,
+          "bs_estimate": 539567087,
+          "bs_estimate_human": "540m",
+          "last_updated": 1795868021,
+          "fair_fight": 20.71
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3533077,
+      "fair_fight": 21.36,
+      "bs_estimate": 575244636,
+      "bs_estimate_human": "575m",
+      "bss_public": 47037,
+      "last_updated": 1795869428,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 47037,
+          "bs_estimate": 575244636,
+          "bs_estimate_human": "575m",
+          "last_updated": 1795869428,
+          "fair_fight": 21.36
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3552276,
+      "fair_fight": 9.72,
+      "bs_estimate": 105639209,
+      "bs_estimate_human": "106m",
+      "bss_public": 20157,
+      "last_updated": 1795867982,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 20157,
+          "bs_estimate": 105639209,
+          "bs_estimate_human": "106m",
+          "last_updated": 1795867982,
+          "fair_fight": 9.72
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3640004,
+      "fair_fight": 3.62,
+      "bs_estimate": 9507214,
+      "bs_estimate_human": "9.51m",
+      "bss_public": 6047,
+      "last_updated": 1795867937,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 6047,
+          "bs_estimate": 9507214,
+          "bs_estimate_human": "9.51m",
+          "last_updated": 1795867937,
+          "fair_fight": 3.62
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3724878,
+      "fair_fight": 16.12,
+      "bs_estimate": 317263602,
+      "bs_estimate_human": "317m",
+      "bss_public": 34932,
+      "last_updated": 1795877554,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 34932,
+          "bs_estimate": 317263602,
+          "bs_estimate_human": "317m",
+          "last_updated": 1795877554,
+          "fair_fight": 16.12
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3738374,
+      "fair_fight": 8.78,
+      "bs_estimate": 84062254,
+      "bs_estimate_human": "84.1m",
+      "bss_public": 17981,
+      "last_updated": 1795908021,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 17981,
+          "bs_estimate": 84062254,
+          "bs_estimate_human": "84.1m",
+          "last_updated": 1795908021,
+          "fair_fight": 8.78
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3767675,
+      "fair_fight": 2.97,
+      "bs_estimate": 5361377,
+      "bs_estimate_human": "5.36m",
+      "bss_public": 4541,
+      "last_updated": 1795876427,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 4541,
+          "bs_estimate": 5361377,
+          "bs_estimate_human": "5.36m",
+          "last_updated": 1795876427,
+          "fair_fight": 2.97
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3888401,
+      "fair_fight": 21.13,
+      "bs_estimate": 562451012,
+      "bs_estimate_human": "562m",
+      "bss_public": 46511,
+      "last_updated": 1795864839,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 46511,
+          "bs_estimate": 562451012,
+          "bs_estimate_human": "562m",
+          "last_updated": 1795864839,
+          "fair_fight": 21.13
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3889522,
+      "fair_fight": 8.2,
+      "bs_estimate": 72025912,
+      "bs_estimate_human": "72m",
+      "bss_public": 16644,
+      "last_updated": 1795904934,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 16644,
+          "bs_estimate": 72025912,
+          "bs_estimate_human": "72m",
+          "last_updated": 1795904934,
+          "fair_fight": 8.2
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3891415,
+      "fair_fight": 5.71,
+      "bs_estimate": 30805639,
+      "bs_estimate_human": "30.8m",
+      "bss_public": 10885,
+      "last_updated": 1795878522,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 10885,
+          "bs_estimate": 30805639,
+          "bs_estimate_human": "30.8m",
+          "last_updated": 1795878522,
+          "fair_fight": 5.71
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3892100,
+      "fair_fight": 5.54,
+      "bs_estimate": 28566804,
+      "bs_estimate_human": "28.6m",
+      "bss_public": 10482,
+      "last_updated": 1795867965,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 10482,
+          "bs_estimate": 28566804,
+          "bs_estimate_human": "28.6m",
+          "last_updated": 1795867965,
+          "fair_fight": 5.54
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3906974,
+      "fair_fight": 4.33,
+      "bs_estimate": 15367390,
+      "bs_estimate_human": "15.4m",
+      "bss_public": 7688,
+      "last_updated": 1795913367,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 7688,
+          "bs_estimate": 15367390,
+          "bs_estimate_human": "15.4m",
+          "last_updated": 1795913367,
+          "fair_fight": 4.33
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3974124,
+      "fair_fight": 6.01,
+      "bs_estimate": 34840982,
+      "bs_estimate_human": "34.8m",
+      "bss_public": 11576,
+      "last_updated": 1795893039,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 11576,
+          "bs_estimate": 34840982,
+          "bs_estimate_human": "34.8m",
+          "last_updated": 1795893039,
+          "fair_fight": 6.01
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3997246,
+      "fair_fight": 4.84,
+      "bs_estimate": 20455994,
+      "bs_estimate_human": "20.5m",
+      "bss_public": 8870,
+      "last_updated": 1795878506,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 8870,
+          "bs_estimate": 20455994,
+          "bs_estimate_human": "20.5m",
+          "last_updated": 1795878506,
+          "fair_fight": 4.84
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 4013726,
+      "fair_fight": 2.8,
+      "bs_estimate": 4503784,
+      "bs_estimate_human": "4.5m",
+      "bss_public": 4162,
+      "last_updated": 1795356379,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 4162,
+          "bs_estimate": 4503784,
+          "bs_estimate_human": "4.5m",
+          "last_updated": 1795356379,
+          "fair_fight": 2.8
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 4090979,
+      "fair_fight": 2.8,
+      "bs_estimate": 4503784,
+      "bs_estimate_human": "4.5m",
+      "bss_public": 4162,
+      "last_updated": 1795879928,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 4162,
+          "bs_estimate": 4503784,
+          "bs_estimate_human": "4.5m",
+          "last_updated": 1795879928,
+          "fair_fight": 2.8
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 4129206,
+      "fair_fight": 3.58,
+      "bs_estimate": 9217030,
+      "bs_estimate_human": "9.22m",
+      "bss_public": 5954,
+      "last_updated": 1795876464,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 5954,
+          "bs_estimate": 9217030,
+          "bs_estimate_human": "9.22m",
+          "last_updated": 1795876464,
+          "fair_fight": 3.58
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 4213661,
+      "fair_fight": 6.73,
+      "bs_estimate": 45529195,
+      "bs_estimate_human": "45.5m",
+      "bss_public": 13233,
+      "last_updated": 1795878440,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 13233,
+          "bs_estimate": 45529195,
+          "bs_estimate_human": "45.5m",
+          "last_updated": 1795878440,
+          "fair_fight": 6.73
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 4386668,
+      "fair_fight": 1.55,
+      "bs_estimate": 423990,
+      "bs_estimate_human": "424k",
+      "bss_public": 1277,
+      "last_updated": 1795819906,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 1277,
+          "bs_estimate": 423990,
+          "bs_estimate_human": "424k",
+          "last_updated": 1795819906,
+          "fair_fight": 1.55
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
     }
   ]
 }
