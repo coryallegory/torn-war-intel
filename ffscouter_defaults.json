@@ -1,2065 +1,94 @@
 {
-  "faction_id": 18569,
-  "faction_name": "Romania Elite Kommando",
-  "generated_at": 1796874873,
+  "faction_id": 15929,
+  "faction_name": "The Inquisition",
+  "generated_at": 1797356478,
   "data": [
     {
-      "player_id": 3967,
-      "fair_fight": 108.69,
-      "bs_estimate": 18509270486,
-      "bs_estimate_human": "18.5b",
-      "bss_public": 268483,
-      "last_updated": 1796692535,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 4362112448,
-          "speed": 2734462070,
-          "defense": 4445484176,
-          "dexterity": 6967211792,
-          "total": 18509270486,
-          "last_updated": 1796692535,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 269260,
-          "bs_estimate": 18850246376,
-          "bs_estimate_human": "18.9b",
-          "last_updated": 1795860723,
-          "fair_fight": 109.01
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 18509270486,
-          "bs_estimate_human": "18.5b",
-          "last_updated": 1796692535,
-          "source": "tornstats",
-          "fair_fight": 108.69
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 69307,
-      "fair_fight": 83.97,
-      "bs_estimate": 11056898085,
-      "bs_estimate_human": "11.1b",
-      "bss_public": 206842,
-      "last_updated": 1796691972,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2011376907,
-          "speed": 1902009725,
-          "defense": 2594057116,
-          "dexterity": 4549454337,
-          "total": 11056898085,
-          "last_updated": 1796691972,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 206117,
-          "bs_estimate": 11045896599,
-          "bs_estimate_human": "11b",
-          "last_updated": 1795524285,
-          "fair_fight": 83.68
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 11056898085,
-          "bs_estimate_human": "11.1b",
-          "last_updated": 1796691972,
-          "source": "tornstats",
-          "fair_fight": 83.97
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 117941,
-      "fair_fight": 98.6,
-      "bs_estimate": 14947563136,
-      "bs_estimate_human": "14.9b",
-      "bss_public": 243313,
-      "last_updated": 1796691917,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 4388662003,
-          "speed": 3890781255,
-          "defense": 2559283311,
-          "dexterity": 4108836567,
-          "total": 14947563136,
-          "last_updated": 1796691917,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 241747,
-          "bs_estimate": 15194819122,
-          "bs_estimate_human": "15.2b",
-          "last_updated": 1795265700,
-          "fair_fight": 97.97
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 14947563136,
-          "bs_estimate_human": "14.9b",
-          "last_updated": 1796691917,
-          "source": "tornstats",
-          "fair_fight": 98.6
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 276310,
-      "fair_fight": 110.15,
-      "bs_estimate": 21679661374,
-      "bs_estimate_human": "21.7b",
-      "bss_public": 272104,
-      "last_updated": 1796692142,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 3092305702,
-          "speed": 2648255678,
-          "defense": 2347546363,
-          "dexterity": 13591553631,
-          "total": 21679661374,
-          "last_updated": 1796692142,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 271229,
-          "bs_estimate": 19126944315,
-          "bs_estimate_human": "19.1b",
-          "last_updated": 1796420044,
-          "fair_fight": 109.8
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 21679661374,
-          "bs_estimate_human": "21.7b",
-          "last_updated": 1796692142,
-          "source": "tornstats",
-          "fair_fight": 110.15
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 349512,
-      "fair_fight": 62.84,
-      "bs_estimate": 5953250042,
-      "bs_estimate_human": "5.95b",
-      "bss_public": 154176,
-      "last_updated": 1796691973,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1609177633,
-          "speed": 1618710945,
-          "defense": 1350897637,
-          "dexterity": 1374463827,
-          "total": 5953250042,
-          "last_updated": 1796691973,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 154291,
-          "bs_estimate": 6189485297,
-          "bs_estimate_human": "6.19b",
-          "last_updated": 1795793951,
-          "fair_fight": 62.89
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 5953250042,
-          "bs_estimate_human": "5.95b",
-          "last_updated": 1796691973,
-          "source": "tornstats",
-          "fair_fight": 62.84
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 353917,
-      "fair_fight": 74.24,
-      "bs_estimate": 8334461794,
-      "bs_estimate_human": "8.33b",
-      "bss_public": 182576,
-      "last_updated": 1796692368,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2129433389,
-          "speed": 2021493100,
-          "defense": 2063859439,
-          "dexterity": 2119675866,
-          "total": 8334461794,
-          "last_updated": 1796692368,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 180796,
-          "bs_estimate": 8498670340,
-          "bs_estimate_human": "8.5b",
-          "last_updated": 1795250411,
-          "fair_fight": 73.52
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 8334461794,
-          "bs_estimate_human": "8.33b",
-          "last_updated": 1796692368,
-          "source": "tornstats",
-          "fair_fight": 74.24
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 375285,
-      "fair_fight": 78.52,
-      "bs_estimate": 9337802615,
-      "bs_estimate_human": "9.34b",
-      "bss_public": 193255,
-      "last_updated": 1796692155,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2257667644,
-          "speed": 2356296022,
-          "defense": 2383701927,
-          "dexterity": 2340137022,
-          "total": 9337802615,
-          "last_updated": 1796692155,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 191332,
-          "bs_estimate": 9518062898,
-          "bs_estimate_human": "9.52b",
-          "last_updated": 1794731288,
-          "fair_fight": 77.75
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 9337802615,
-          "bs_estimate_human": "9.34b",
-          "last_updated": 1796692155,
-          "source": "tornstats",
-          "fair_fight": 78.52
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 420103,
-      "fair_fight": 64.29,
-      "bs_estimate": 6392530050,
-      "bs_estimate_human": "6.39b",
-      "bss_public": 157786,
-      "last_updated": 1796692574,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1830677847,
-          "speed": 1539436092,
-          "defense": 2172344833,
-          "dexterity": 850071278,
-          "total": 6392530050,
-          "last_updated": 1796692574,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 156820,
-          "bs_estimate": 6394053224,
-          "bs_estimate_human": "6.39b",
-          "last_updated": 1795794058,
-          "fair_fight": 63.9
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 6392530050,
-          "bs_estimate_human": "6.39b",
-          "last_updated": 1796692574,
-          "source": "tornstats",
-          "fair_fight": 64.29
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 581407,
-      "fair_fight": 88.02,
-      "bs_estimate": 11854880163,
-      "bs_estimate_human": "11.9b",
-      "bss_public": 216952,
-      "last_updated": 1796692250,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2328685184,
-          "speed": 2795876010,
-          "defense": 2970021224,
-          "dexterity": 3760297745,
-          "total": 11854880163,
-          "last_updated": 1796692250,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 216640,
-          "bs_estimate": 12202551296,
-          "bs_estimate_human": "12.2b",
-          "last_updated": 1795258756,
-          "fair_fight": 87.9
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 11854880163,
-          "bs_estimate_human": "11.9b",
-          "last_updated": 1796692250,
-          "source": "tornstats",
-          "fair_fight": 88.02
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 660749,
-      "fair_fight": 62.89,
-      "bs_estimate": 8042149888,
-      "bs_estimate_human": "8.04b",
-      "bss_public": 154290,
-      "last_updated": 1796692389,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2026978206,
-          "speed": 2428621883,
-          "defense": 9865,
-          "dexterity": 3586539934,
-          "total": 8042149888,
-          "last_updated": 1796692389,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 152964,
-          "bs_estimate": 6083476177,
-          "bs_estimate_human": "6.08b",
-          "last_updated": 1791575156,
-          "fair_fight": 62.36
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 8042149888,
-          "bs_estimate_human": "8.04b",
-          "last_updated": 1796692389,
-          "source": "tornstats",
-          "fair_fight": 62.89
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 791215,
-      "fair_fight": 71.67,
-      "bs_estimate": 8860840290,
-      "bs_estimate_human": "8.86b",
-      "bss_public": 176168,
-      "last_updated": 1796691917,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1015340183,
-          "speed": 1023194707,
-          "defense": 1609162716,
-          "dexterity": 5213142684,
-          "total": 8860840290,
-          "last_updated": 1796691917,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 175851,
-          "bs_estimate": 8040129292,
-          "bs_estimate_human": "8.04b",
-          "last_updated": 1795257866,
-          "fair_fight": 71.54
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 8860840290,
-          "bs_estimate_human": "8.86b",
-          "last_updated": 1796691917,
-          "source": "tornstats",
-          "fair_fight": 71.67
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 855822,
-      "fair_fight": 84.29,
-      "bs_estimate": 11125787003,
-      "bs_estimate_human": "11.1b",
-      "bss_public": 207630,
-      "last_updated": 1796692387,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 3129072458,
-          "speed": 2954328057,
-          "defense": 3723259878,
-          "dexterity": 1319126610,
-          "total": 11125787003,
-          "last_updated": 1796692387,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 206198,
-          "bs_estimate": 11054579953,
-          "bs_estimate_human": "11.1b",
-          "last_updated": 1793523116,
-          "fair_fight": 83.71
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 11125787003,
-          "bs_estimate_human": "11.1b",
-          "last_updated": 1796692387,
-          "source": "tornstats",
-          "fair_fight": 84.29
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 984117,
-      "fair_fight": 47.48,
-      "bs_estimate": 3811633981,
-      "bs_estimate_human": "3.81b",
-      "bss_public": 115879,
-      "last_updated": 1796692151,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1251753780,
-          "speed": 1253513957,
-          "defense": 1195838754,
-          "dexterity": 110527490,
-          "total": 3811633981,
-          "last_updated": 1796692151,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 115161,
-          "bs_estimate": 3448134540,
-          "bs_estimate_human": "3.45b",
-          "last_updated": 1795832815,
-          "fair_fight": 47.19
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3811633981,
-          "bs_estimate_human": "3.81b",
-          "last_updated": 1796692151,
-          "source": "tornstats",
-          "fair_fight": 47.48
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1006698,
-      "fair_fight": 55.66,
-      "bs_estimate": 6476563148,
-      "bs_estimate_human": "6.48b",
-      "bss_public": 136270,
-      "last_updated": 1796692221,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2476335218,
-          "speed": 1000173835,
-          "defense": 3000042166,
-          "dexterity": 11929,
-          "total": 6476563148,
-          "last_updated": 1796692221,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 136143,
-          "bs_estimate": 4819078277,
-          "bs_estimate_human": "4.82b",
-          "last_updated": 1795851533,
-          "fair_fight": 55.61
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 6476563148,
-          "bs_estimate_human": "6.48b",
-          "last_updated": 1796692221,
-          "source": "tornstats",
-          "fair_fight": 55.66
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1012262,
-      "fair_fight": 83.09,
-      "bs_estimate": 12035011822,
-      "bs_estimate_human": "12b",
-      "bss_public": 204659,
-      "last_updated": 1796692326,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2763120286,
-          "speed": 1228987324,
-          "defense": 1161661292,
-          "dexterity": 6881242920,
-          "total": 12035011822,
-          "last_updated": 1796692326,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 210286,
-          "bs_estimate": 11497252467,
-          "bs_estimate_human": "11.5b",
-          "last_updated": 1796389581,
-          "fair_fight": 85.35
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 12035011822,
-          "bs_estimate_human": "12b",
-          "last_updated": 1796692326,
-          "source": "tornstats",
-          "fair_fight": 83.09
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1060649,
-      "fair_fight": 81.36,
-      "bs_estimate": 11318430882,
-      "bs_estimate_human": "11.3b",
-      "bss_public": 200346,
-      "last_updated": 1796692560,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1819633809,
-          "speed": 1634317028,
-          "defense": 1324302472,
-          "dexterity": 6540177573,
-          "total": 11318430882,
-          "last_updated": 1796692560,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 199409,
-          "bs_estimate": 10338626813,
-          "bs_estimate_human": "10.3b",
-          "last_updated": 1795789078,
-          "fair_fight": 80.99
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 11318430882,
-          "bs_estimate_human": "11.3b",
-          "last_updated": 1796692560,
-          "source": "tornstats",
-          "fair_fight": 81.36
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1090192,
-      "fair_fight": 83.27,
-      "bs_estimate": 10588658508,
-      "bs_estimate_human": "10.6b",
-      "bss_public": 205088,
-      "last_updated": 1796692081,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2790350658,
-          "speed": 2887214881,
-          "defense": 1929921394,
-          "dexterity": 2981171575,
-          "total": 10588658508,
-          "last_updated": 1796692081,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 203716,
-          "bs_estimate": 10790054251,
-          "bs_estimate_human": "10.8b",
-          "last_updated": 1793530049,
-          "fair_fight": 82.72
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 10588658508,
-          "bs_estimate_human": "10.6b",
-          "last_updated": 1796692081,
-          "source": "tornstats",
-          "fair_fight": 83.27
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1095910,
-      "fair_fight": 66.91,
-      "bs_estimate": 6926880340,
-      "bs_estimate_human": "6.93b",
-      "bss_public": 164319,
-      "last_updated": 1796692272,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1195398800,
-          "speed": 1184162757,
-          "defense": 2393490957,
-          "dexterity": 2153827826,
-          "total": 6926880340,
-          "last_updated": 1796692272,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 163127,
-          "bs_estimate": 6918708714,
-          "bs_estimate_human": "6.92b",
-          "last_updated": 1796142477,
-          "fair_fight": 66.43
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 6926880340,
-          "bs_estimate_human": "6.93b",
-          "last_updated": 1796692272,
-          "source": "tornstats",
-          "fair_fight": 66.91
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1174171,
-      "fair_fight": 112.69,
-      "bs_estimate": 20244925587,
-      "bs_estimate_human": "20.2b",
-      "bss_public": 278450,
-      "last_updated": 1796692270,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 3306635811,
-          "speed": 2924634101,
-          "defense": 5879237594,
-          "dexterity": 8134418081,
-          "total": 20244925587,
-          "last_updated": 1796692270,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 276133,
-          "bs_estimate": 19824852759,
-          "bs_estimate_human": "19.8b",
-          "last_updated": 1791552093,
-          "fair_fight": 111.76
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 20244925587,
-          "bs_estimate_human": "20.2b",
-          "last_updated": 1796692270,
-          "source": "tornstats",
-          "fair_fight": 112.69
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1251123,
-      "fair_fight": 49.81,
-      "bs_estimate": 3707411928,
-      "bs_estimate_human": "3.71b",
-      "bss_public": 121671,
-      "last_updated": 1796692096,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 873244514,
-          "speed": 829506545,
-          "defense": 1003672335,
-          "dexterity": 1000988534,
-          "total": 3707411928,
-          "last_updated": 1796692096,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 121409,
-          "bs_estimate": 3832437773,
-          "bs_estimate_human": "3.83b",
-          "last_updated": 1795793292,
-          "fair_fight": 49.7
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3707411928,
-          "bs_estimate_human": "3.71b",
-          "last_updated": 1796692096,
-          "source": "tornstats",
-          "fair_fight": 49.81
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1395855,
-      "fair_fight": 74.9,
-      "bs_estimate": 8555761285,
-      "bs_estimate_human": "8.56b",
-      "bss_public": 184229,
-      "last_updated": 1796691958,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1841396806,
-          "speed": 1843054359,
-          "defense": 2045998636,
-          "dexterity": 2825311484,
-          "total": 8555761285,
-          "last_updated": 1796691958,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 183663,
-          "bs_estimate": 8770345368,
-          "bs_estimate_human": "8.77b",
-          "last_updated": 1795583018,
-          "fair_fight": 74.67
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 8555761285,
-          "bs_estimate_human": "8.56b",
-          "last_updated": 1796691958,
-          "source": "tornstats",
-          "fair_fight": 74.9
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1402442,
-      "fair_fight": 89.52,
-      "bs_estimate": 12487871379,
-      "bs_estimate_human": "12.5b",
-      "bss_public": 220686,
-      "last_updated": 1796692387,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 4547200342,
-          "speed": 2240500684,
-          "defense": 2136550395,
-          "dexterity": 3563619958,
-          "total": 12487871379,
-          "last_updated": 1796692387,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 219379,
-          "bs_estimate": 12513057867,
-          "bs_estimate_human": "12.5b",
-          "last_updated": 1795261219,
-          "fair_fight": 89
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 12487871379,
-          "bs_estimate_human": "12.5b",
-          "last_updated": 1796692387,
-          "source": "tornstats",
-          "fair_fight": 89.52
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1547715,
-      "fair_fight": 77.33,
-      "bs_estimate": 9607889648,
-      "bs_estimate_human": "9.61b",
-      "bss_public": 190295,
-      "last_updated": 1796692461,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 4620028690,
-          "speed": 1642005750,
-          "defense": 1669587638,
-          "dexterity": 1676267570,
-          "total": 9607889648,
-          "last_updated": 1796692461,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 189147,
-          "bs_estimate": 9301912778,
-          "bs_estimate_human": "9.3b",
-          "last_updated": 1794454269,
-          "fair_fight": 76.87
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 9607889648,
-          "bs_estimate_human": "9.61b",
-          "last_updated": 1796692461,
-          "source": "tornstats",
-          "fair_fight": 77.33
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1563737,
-      "fair_fight": 49.96,
-      "bs_estimate": 3730702687,
-      "bs_estimate_human": "3.73b",
-      "bss_public": 122054,
-      "last_updated": 1796692104,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 965677539,
-          "speed": 997710305,
-          "defense": 963333492,
-          "dexterity": 803981351,
-          "total": 3730702687,
-          "last_updated": 1796692104,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 121481,
-          "bs_estimate": 3836984674,
-          "bs_estimate_human": "3.84b",
-          "last_updated": 1795793840,
-          "fair_fight": 49.73
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3730702687,
-          "bs_estimate_human": "3.73b",
-          "last_updated": 1796692104,
-          "source": "tornstats",
-          "fair_fight": 49.96
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1586335,
-      "fair_fight": 58.35,
-      "bs_estimate": 5296326898,
-      "bs_estimate_human": "5.3b",
-      "bss_public": 142966,
-      "last_updated": 1796692152,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2262848932,
-          "speed": 1010291608,
-          "defense": 1011944217,
-          "dexterity": 1011242141,
-          "total": 5296326898,
-          "last_updated": 1796692152,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 142487,
-          "bs_estimate": 5278661744,
-          "bs_estimate_human": "5.28b",
-          "last_updated": 1795793547,
-          "fair_fight": 58.15
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 5296326898,
-          "bs_estimate_human": "5.3b",
-          "last_updated": 1796692152,
-          "source": "tornstats",
-          "fair_fight": 58.35
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1599597,
-      "fair_fight": 29.63,
-      "bs_estimate": 1362353302,
-      "bs_estimate_human": "1.36b",
-      "bss_public": 71383,
-      "last_updated": 1796691943,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 662051067,
-          "speed": 277395964,
-          "defense": 179190414,
-          "dexterity": 243715857,
-          "total": 1362353302,
-          "last_updated": 1796691943,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 71154,
-          "bs_estimate": 1316351846,
-          "bs_estimate_human": "1.32b",
-          "last_updated": 1796513091,
-          "fair_fight": 29.54
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 1362353302,
-          "bs_estimate_human": "1.36b",
-          "last_updated": 1796691943,
-          "source": "tornstats",
-          "fair_fight": 29.63
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1606814,
-      "fair_fight": 56.45,
-      "bs_estimate": 4970769133,
-      "bs_estimate_human": "4.97b",
-      "bss_public": 138229,
-      "last_updated": 1796692098,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1169561466,
-          "speed": 1119357297,
-          "defense": 2031640581,
-          "dexterity": 650209789,
-          "total": 4970769133,
-          "last_updated": 1796692098,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 137139,
-          "bs_estimate": 4889847384,
-          "bs_estimate_human": "4.89b",
-          "last_updated": 1796419521,
-          "fair_fight": 56.01
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 4970769133,
-          "bs_estimate_human": "4.97b",
-          "last_updated": 1796692098,
-          "source": "tornstats",
-          "fair_fight": 56.45
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1698166,
-      "fair_fight": 16.45,
-      "bs_estimate": 522889302,
-      "bs_estimate_human": "523m",
-      "bss_public": 38510,
-      "last_updated": 1796693136,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 274723888,
-          "speed": 203904920,
-          "defense": 1195979,
-          "dexterity": 43064515,
-          "total": 522889302,
-          "last_updated": 1796693136,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 38494,
-          "bs_estimate": 385264890,
-          "bs_estimate_human": "385m",
-          "last_updated": 1796504955,
-          "fair_fight": 16.44
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 522889302,
-          "bs_estimate_human": "523m",
-          "last_updated": 1796693136,
-          "source": "tornstats",
-          "fair_fight": 16.45
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1704008,
-      "fair_fight": 35.42,
-      "bs_estimate": 2384000906,
-      "bs_estimate_human": "2.38b",
-      "bss_public": 85815,
-      "last_updated": 1796692593,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 701086312,
-          "speed": 721088797,
-          "defense": 959554255,
-          "dexterity": 2271542,
-          "total": 2384000906,
-          "last_updated": 1796692593,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 84869,
-          "bs_estimate": 1872714262,
-          "bs_estimate_human": "1.87b",
-          "last_updated": 1795847002,
-          "fair_fight": 35.04
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 2384000906,
-          "bs_estimate_human": "2.38b",
-          "last_updated": 1796692593,
-          "source": "tornstats",
-          "fair_fight": 35.42
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1705966,
-      "fair_fight": 57.63,
-      "bs_estimate": 5103841914,
-      "bs_estimate_human": "5.1b",
-      "bss_public": 141174,
-      "last_updated": 1796692112,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1031491577,
-          "speed": 1006837361,
-          "defense": 1056556900,
-          "dexterity": 2008956076,
-          "total": 5103841914,
-          "last_updated": 1796692112,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 140801,
-          "bs_estimate": 5154479616,
-          "bs_estimate_human": "5.15b",
-          "last_updated": 1795793374,
-          "fair_fight": 57.48
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 5103841914,
-          "bs_estimate_human": "5.1b",
-          "last_updated": 1796692112,
-          "source": "tornstats",
-          "fair_fight": 57.63
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1828434,
-      "fair_fight": 93.04,
-      "bs_estimate": 14517581633,
-      "bs_estimate_human": "14.5b",
-      "bss_public": 229444,
-      "last_updated": 1796692035,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2114477009,
-          "speed": 2072870366,
-          "defense": 7954095950,
-          "dexterity": 2376138308,
-          "total": 14517581633,
-          "last_updated": 1796692035,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 228856,
-          "bs_estimate": 13617517872,
-          "bs_estimate_human": "13.6b",
-          "last_updated": 1795863112,
-          "fair_fight": 92.8
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 14517581633,
-          "bs_estimate_human": "14.5b",
-          "last_updated": 1796692035,
-          "source": "tornstats",
-          "fair_fight": 93.04
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1891440,
-      "fair_fight": 61.22,
-      "bs_estimate": 5866885055,
-      "bs_estimate_human": "5.87b",
-      "bss_public": 150130,
-      "last_updated": 1796692363,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1771702863,
-          "speed": 1276785832,
-          "defense": 2140022229,
-          "dexterity": 678374131,
-          "total": 5866885055,
-          "last_updated": 1796692363,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 150075,
-          "bs_estimate": 5855851463,
-          "bs_estimate_human": "5.86b",
-          "last_updated": 1795793689,
-          "fair_fight": 61.2
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 5866885055,
-          "bs_estimate_human": "5.87b",
-          "last_updated": 1796692363,
-          "source": "tornstats",
-          "fair_fight": 61.22
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1918001,
-      "fair_fight": 34.52,
-      "bs_estimate": 2490759590,
-      "bs_estimate_human": "2.49b",
-      "bss_public": 83555,
-      "last_updated": 1796692612,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 500078105,
-          "speed": 464579264,
-          "defense": 1525768404,
-          "dexterity": 333817,
-          "total": 2490759590,
-          "last_updated": 1796692612,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 81224,
-          "bs_estimate": 1715307926,
-          "bs_estimate_human": "1.72b",
-          "last_updated": 1795806537,
-          "fair_fight": 33.58
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 2490759590,
-          "bs_estimate_human": "2.49b",
-          "last_updated": 1796692612,
-          "source": "tornstats",
-          "fair_fight": 34.52
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1956064,
-      "fair_fight": 53.57,
-      "bs_estimate": 4305353018,
-      "bs_estimate_human": "4.31b",
-      "bss_public": 131050,
-      "last_updated": 1796692330,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1277002574,
-          "speed": 1007105275,
-          "defense": 1001061129,
-          "dexterity": 1020184040,
-          "total": 4305353018,
-          "last_updated": 1796692330,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 130684,
-          "bs_estimate": 4440360043,
-          "bs_estimate_human": "4.44b",
-          "last_updated": 1795793626,
-          "fair_fight": 53.42
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 4305353018,
-          "bs_estimate_human": "4.31b",
-          "last_updated": 1796692330,
-          "source": "tornstats",
-          "fair_fight": 53.57
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1963821,
-      "fair_fight": 92.2,
-      "bs_estimate": 13538500621,
-      "bs_estimate_human": "13.5b",
-      "bss_public": 227360,
-      "last_updated": 1796692222,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 5324320293,
-          "speed": 3200865183,
-          "defense": 1459220804,
-          "dexterity": 3554094341,
-          "total": 13538500621,
-          "last_updated": 1796692222,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 225968,
-          "bs_estimate": 13275999626,
-          "bs_estimate_human": "13.3b",
-          "last_updated": 1795772364,
-          "fair_fight": 91.64
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 13538500621,
-          "bs_estimate_human": "13.5b",
-          "last_updated": 1796692222,
-          "source": "tornstats",
-          "fair_fight": 92.2
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1963836,
-      "fair_fight": 68.14,
-      "bs_estimate": 7426364710,
-      "bs_estimate_human": "7.43b",
-      "bss_public": 167368,
-      "last_updated": 1796692326,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2894981538,
-          "speed": 2530594309,
-          "defense": 1000474398,
-          "dexterity": 1000314465,
-          "total": 7426364710,
-          "last_updated": 1796692326,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 167880,
-          "bs_estimate": 7327760544,
-          "bs_estimate_human": "7.33b",
-          "last_updated": 1792937202,
-          "fair_fight": 68.34
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 7426364710,
-          "bs_estimate_human": "7.43b",
-          "last_updated": 1796692326,
-          "source": "tornstats",
-          "fair_fight": 68.14
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 1986439,
-      "fair_fight": 64.77,
-      "bs_estimate": 6491629253,
-      "bs_estimate_human": "6.49b",
-      "bss_public": 158976,
-      "last_updated": 1796692630,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2542493063,
-          "speed": 1594434215,
-          "defense": 1158513892,
-          "dexterity": 1196188083,
-          "total": 6491629253,
-          "last_updated": 1796692630,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 158834,
-          "bs_estimate": 6559342285,
-          "bs_estimate_human": "6.56b",
-          "last_updated": 1795843597,
-          "fair_fight": 64.71
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 6491629253,
-          "bs_estimate_human": "6.49b",
-          "last_updated": 1796692630,
-          "source": "tornstats",
-          "fair_fight": 64.77
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2040513,
-      "fair_fight": 20.29,
-      "bs_estimate": 738957489,
-      "bs_estimate_human": "739m",
-      "bss_public": 48080,
-      "last_updated": 1796692113,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 233441312,
-          "speed": 181629591,
-          "defense": 321982008,
-          "dexterity": 1904578,
-          "total": 738957489,
-          "last_updated": 1796692113,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 45893,
-          "bs_estimate": 547603537,
-          "bs_estimate_human": "548m",
-          "last_updated": 1795265120,
-          "fair_fight": 19.41
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 738957489,
-          "bs_estimate_human": "739m",
-          "last_updated": 1796692113,
-          "source": "tornstats",
-          "fair_fight": 20.29
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2051982,
-      "fair_fight": 64.52,
-      "bs_estimate": 6448240343,
-      "bs_estimate_human": "6.45b",
-      "bss_public": 158355,
-      "last_updated": 1796692221,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1385252501,
-          "speed": 1374159701,
-          "defense": 1103756745,
-          "dexterity": 2585071396,
-          "total": 6448240343,
-          "last_updated": 1796692221,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 157439,
-          "bs_estimate": 6444630068,
-          "bs_estimate_human": "6.44b",
-          "last_updated": 1795862952,
-          "fair_fight": 64.15
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 6448240343,
-          "bs_estimate_human": "6.45b",
-          "last_updated": 1796692221,
-          "source": "tornstats",
-          "fair_fight": 64.52
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2075395,
-      "fair_fight": 79.08,
-      "bs_estimate": 9481682715,
-      "bs_estimate_human": "9.48b",
-      "bss_public": 194645,
-      "last_updated": 1796692029,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2377928548,
-          "speed": 2120201289,
-          "defense": 2478631401,
-          "dexterity": 2504921477,
-          "total": 9481682715,
-          "last_updated": 1796692029,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 193511,
-          "bs_estimate": 9736091852,
-          "bs_estimate_human": "9.74b",
-          "last_updated": 1795253797,
-          "fair_fight": 78.62
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 9481682715,
-          "bs_estimate_human": "9.48b",
-          "last_updated": 1796692029,
-          "source": "tornstats",
-          "fair_fight": 79.08
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2077669,
-      "fair_fight": 79.6,
-      "bs_estimate": 9630984984,
-      "bs_estimate_human": "9.63b",
-      "bss_public": 195960,
-      "last_updated": 1796692230,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2235124103,
-          "speed": 2061451167,
-          "defense": 2744057335,
-          "dexterity": 2590352379,
-          "total": 9630984984,
-          "last_updated": 1796692230,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 196661,
-          "bs_estimate": 10055642720,
-          "bs_estimate_human": "10.1b",
-          "last_updated": 1796572307,
-          "fair_fight": 79.89
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 9630984984,
-          "bs_estimate_human": "9.63b",
-          "last_updated": 1796692230,
-          "source": "tornstats",
-          "fair_fight": 79.6
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2094364,
-      "fair_fight": 85.16,
-      "bs_estimate": 11699939882,
-      "bs_estimate_human": "11.7b",
-      "bss_public": 209807,
-      "last_updated": 1796692042,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2458610839,
-          "speed": 2579673487,
-          "defense": 1322028860,
-          "dexterity": 5339626696,
-          "total": 11699939882,
-          "last_updated": 1796692042,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 207793,
-          "bs_estimate": 11226262021,
-          "bs_estimate_human": "11.2b",
-          "last_updated": 1795258776,
-          "fair_fight": 84.35
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 11699939882,
-          "bs_estimate_human": "11.7b",
-          "last_updated": 1796692042,
-          "source": "tornstats",
-          "fair_fight": 85.16
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2098236,
-      "fair_fight": 35.39,
-      "bs_estimate": 2106054923,
-      "bs_estimate_human": "2.11b",
-      "bss_public": 85739,
-      "last_updated": 1796692055,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 306716952,
-          "speed": 299543230,
-          "defense": 1263486483,
-          "dexterity": 236308258,
-          "total": 2106054923,
-          "last_updated": 1796692055,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 85531,
-          "bs_estimate": 1902043510,
-          "bs_estimate_human": "1.9b",
-          "last_updated": 1796670769,
-          "fair_fight": 35.31
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 2106054923,
-          "bs_estimate_human": "2.11b",
-          "last_updated": 1796692055,
-          "source": "tornstats",
-          "fair_fight": 35.39
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2133934,
-      "fair_fight": 41.85,
-      "bs_estimate": 2752069037,
-      "bs_estimate_human": "2.75b",
-      "bss_public": 101836,
-      "last_updated": 1796692075,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 629807827,
-          "speed": 508593691,
-          "defense": 1269005528,
-          "dexterity": 344661991,
-          "total": 2752069037,
-          "last_updated": 1796692075,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 98030,
-          "bs_estimate": 2498569034,
-          "bs_estimate_human": "2.5b",
-          "last_updated": 1793307906,
-          "fair_fight": 40.32
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 2752069037,
-          "bs_estimate_human": "2.75b",
-          "last_updated": 1796692075,
-          "source": "tornstats",
-          "fair_fight": 41.85
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2144336,
-      "fair_fight": 47.25,
-      "bs_estimate": 3430857752,
-      "bs_estimate_human": "3.43b",
-      "bss_public": 115293,
-      "last_updated": 1796692078,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 944540021,
-          "speed": 1001093380,
-          "defense": 1087573025,
-          "dexterity": 397651326,
-          "total": 3430857752,
-          "last_updated": 1796692078,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 115160,
-          "bs_estimate": 3448074656,
-          "bs_estimate_human": "3.45b",
-          "last_updated": 1796700987,
-          "fair_fight": 47.19
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3430857752,
-          "bs_estimate_human": "3.43b",
-          "last_updated": 1796692078,
-          "source": "tornstats",
-          "fair_fight": 47.25
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2172174,
-      "fair_fight": 28.84,
-      "bs_estimate": 1648362443,
-      "bs_estimate_human": "1.65b",
-      "bss_public": 69402,
-      "last_updated": 1796692595,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 315190449,
-          "speed": 371400451,
-          "defense": 959822401,
-          "dexterity": 1949142,
-          "total": 1648362443,
-          "last_updated": 1796692595,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 68905,
-          "bs_estimate": 1234453747,
-          "bs_estimate_human": "1.23b",
-          "last_updated": 1795806103,
-          "fair_fight": 28.64
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 1648362443,
-          "bs_estimate_human": "1.65b",
-          "last_updated": 1796692595,
-          "source": "tornstats",
-          "fair_fight": 28.84
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2248306,
-      "fair_fight": 67.16,
-      "bs_estimate": 6883477919,
-      "bs_estimate_human": "6.88b",
-      "bss_public": 164928,
-      "last_updated": 1796692249,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1518068027,
-          "speed": 1216407827,
-          "defense": 2030100267,
-          "dexterity": 2118901798,
-          "total": 6883477919,
-          "last_updated": 1796692249,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 164408,
-          "bs_estimate": 7027797521,
-          "bs_estimate_human": "7.03b",
-          "last_updated": 1795793452,
-          "fair_fight": 66.95
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 6883477919,
-          "bs_estimate_human": "6.88b",
-          "last_updated": 1796692249,
-          "source": "tornstats",
-          "fair_fight": 67.16
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2253152,
-      "fair_fight": 81.16,
-      "bs_estimate": 12102365365,
-      "bs_estimate_human": "12.1b",
-      "bss_public": 199836,
-      "last_updated": 1796692146,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1610056334,
-          "speed": 1480419355,
-          "defense": 8001840368,
-          "dexterity": 1010049308,
-          "total": 12102365365,
-          "last_updated": 1796692146,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 198434,
-          "bs_estimate": 10237773613,
-          "bs_estimate_human": "10.2b",
-          "last_updated": 1795249144,
-          "fair_fight": 80.6
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 12102365365,
-          "bs_estimate_human": "12.1b",
-          "last_updated": 1796692146,
-          "source": "tornstats",
-          "fair_fight": 81.16
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2268696,
-      "fair_fight": 46.13,
-      "bs_estimate": 3216671952,
-      "bs_estimate_human": "3.22b",
-      "bss_public": 112520,
-      "last_updated": 1796692157,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 761532829,
-          "speed": 631708842,
-          "defense": 1165392861,
-          "dexterity": 658037420,
-          "total": 3216671952,
-          "last_updated": 1796692157,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 112452,
-          "bs_estimate": 3287817599,
-          "bs_estimate_human": "3.29b",
-          "last_updated": 1795794321,
-          "fair_fight": 46.11
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3216671952,
-          "bs_estimate_human": "3.22b",
-          "last_updated": 1796692157,
-          "source": "tornstats",
-          "fair_fight": 46.13
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2307282,
-      "fair_fight": 71.4,
-      "bs_estimate": 7982367348,
-      "bs_estimate_human": "7.98b",
-      "bss_public": 175512,
-      "last_updated": 1796692192,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1971977277,
-          "speed": 1508466971,
-          "defense": 1228922486,
-          "dexterity": 3273000614,
-          "total": 7982367348,
-          "last_updated": 1796692192,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 174825,
-          "bs_estimate": 7946582963,
-          "bs_estimate_human": "7.95b",
-          "last_updated": 1795731897,
-          "fair_fight": 71.13
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 7982367348,
-          "bs_estimate_human": "7.98b",
-          "last_updated": 1796692192,
-          "source": "tornstats",
-          "fair_fight": 71.4
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2311181,
-      "fair_fight": 54.66,
-      "bs_estimate": 4825636316,
-      "bs_estimate_human": "4.83b",
-      "bss_public": 133779,
-      "last_updated": 1796692215,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 786967303,
-          "speed": 656661731,
-          "defense": 944014175,
-          "dexterity": 2437993107,
-          "total": 4825636316,
-          "last_updated": 1796692215,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 133745,
-          "bs_estimate": 4650808507,
-          "bs_estimate_human": "4.65b",
-          "last_updated": 1796400506,
-          "fair_fight": 54.65
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 4825636316,
-          "bs_estimate_human": "4.83b",
-          "last_updated": 1796692215,
-          "source": "tornstats",
-          "fair_fight": 54.66
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2315361,
-      "fair_fight": 58.82,
-      "bs_estimate": 5402073157,
-      "bs_estimate_human": "5.4b",
-      "bss_public": 144143,
-      "last_updated": 1793464273,
+      "player_id": 3403,
+      "fair_fight": 80.74,
+      "bs_estimate": 11217511486,
+      "bs_estimate_human": "11.2b",
+      "bss_public": 207712,
+      "last_updated": 1793763985,
       "source": "bss",
       "distribution": null,
       "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 144143,
-          "bs_estimate": 5402073157,
-          "bs_estimate_human": "5.4b",
-          "last_updated": 1793464273,
-          "fair_fight": 58.82
+          "bss_public": 207712,
+          "bs_estimate": 11217511486,
+          "bs_estimate_human": "11.2b",
+          "last_updated": 1793763985,
+          "fair_fight": 80.74
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 277342,
+      "fair_fight": 117.69,
+      "bs_estimate": 24018676136,
+      "bs_estimate_human": "24b",
+      "bss_public": 303940,
+      "last_updated": 1797126330,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 303940,
+          "bs_estimate": 24018676136,
+          "bs_estimate_human": "24b",
+          "last_updated": 1797126330,
+          "fair_fight": 117.69
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 463664,
+      "fair_fight": 73.61,
+      "bs_estimate": 9300437490,
+      "bs_estimate_human": "9.3b",
+      "bss_public": 189132,
+      "last_updated": 1796419726,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 189132,
+          "bs_estimate": 9300437490,
+          "bs_estimate_human": "9.3b",
+          "last_updated": 1796419726,
+          "fair_fight": 73.61
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 528303,
+      "fair_fight": 44.74,
+      "bs_estimate": 3374870918,
+      "bs_estimate_human": "3.37b",
+      "bss_public": 113931,
+      "last_updated": 1797117927,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 113931,
+          "bs_estimate": 3374870918,
+          "bs_estimate_human": "3.37b",
+          "last_updated": 1797117927,
+          "fair_fight": 44.74
         },
         "premium": null,
         "spies": null
@@ -2067,1804 +96,2108 @@
       "premium_insights_available": false
     },
     {
-      "player_id": 2322568,
-      "fair_fight": 18.67,
-      "bs_estimate": 723396082,
-      "bs_estimate_human": "723m",
-      "bss_public": 44063,
-      "last_updated": 1796692176,
-      "source": "spies",
+      "player_id": 887800,
+      "fair_fight": 1.54,
+      "bs_estimate": 509600,
+      "bs_estimate_human": "510k",
+      "bss_public": 1400,
+      "last_updated": 1797057172,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 389674237,
-          "speed": 311435645,
-          "defense": 10719924,
-          "dexterity": 11566276,
-          "total": 723396082,
-          "last_updated": 1796692176,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 44122,
-          "bs_estimate": 506155230,
-          "bs_estimate_human": "506m",
-          "last_updated": 1796432541,
-          "fair_fight": 18.7
+          "bss_public": 1400,
+          "bs_estimate": 509600,
+          "bs_estimate_human": "510k",
+          "last_updated": 1797057172,
+          "fair_fight": 1.54
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 723396082,
-          "bs_estimate_human": "723m",
-          "last_updated": 1796692176,
-          "source": "tornstats",
-          "fair_fight": 18.67
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2330394,
-      "fair_fight": 20.25,
-      "bs_estimate": 606302131,
-      "bs_estimate_human": "606m",
-      "bss_public": 47978,
-      "last_updated": 1796692387,
-      "source": "spies",
+      "player_id": 917801,
+      "fair_fight": 52.03,
+      "bs_estimate": 4593539746,
+      "bs_estimate_human": "4.59b",
+      "bss_public": 132919,
+      "last_updated": 1797125062,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 103601173,
-          "speed": 109656328,
-          "defense": 110891083,
-          "dexterity": 282153547,
-          "total": 606302131,
-          "last_updated": 1796692387,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 46644,
-          "bs_estimate": 565672312,
-          "bs_estimate_human": "566m",
-          "last_updated": 1795805873,
-          "fair_fight": 19.71
+          "bss_public": 132919,
+          "bs_estimate": 4593539746,
+          "bs_estimate_human": "4.59b",
+          "last_updated": 1797125062,
+          "fair_fight": 52.03
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 606302131,
-          "bs_estimate_human": "606m",
-          "last_updated": 1796692387,
-          "source": "tornstats",
-          "fair_fight": 20.25
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2351827,
-      "fair_fight": 50.2,
-      "bs_estimate": 5946128357,
-      "bs_estimate_human": "5.95b",
-      "bss_public": 122645,
-      "last_updated": 1796692449,
-      "source": "spies",
+      "player_id": 939329,
+      "fair_fight": 41.34,
+      "bs_estimate": 2870541824,
+      "bs_estimate_human": "2.87b",
+      "bss_public": 105074,
+      "last_updated": 1797111022,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 876224410,
-          "speed": 721865448,
-          "defense": 4347982209,
-          "dexterity": 56290,
-          "total": 5946128357,
-          "last_updated": 1796692449,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 122031,
-          "bs_estimate": 3871806890,
-          "bs_estimate_human": "3.87b",
-          "last_updated": 1795856033,
-          "fair_fight": 49.95
+          "bss_public": 105074,
+          "bs_estimate": 2870541824,
+          "bs_estimate_human": "2.87b",
+          "last_updated": 1797111022,
+          "fair_fight": 41.34
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 5946128357,
-          "bs_estimate_human": "5.95b",
-          "last_updated": 1796692449,
-          "source": "tornstats",
-          "fair_fight": 50.2
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2364848,
-      "fair_fight": 44.4,
-      "bs_estimate": 2982626111,
-      "bs_estimate_human": "2.98b",
-      "bss_public": 108201,
-      "last_updated": 1796692196,
-      "source": "spies",
+      "player_id": 1012783,
+      "fair_fight": 69.07,
+      "bs_estimate": 8172714427,
+      "bs_estimate_human": "8.17b",
+      "bss_public": 177295,
+      "last_updated": 1796408739,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 659632428,
-          "speed": 651941057,
-          "defense": 1112963375,
-          "dexterity": 558089251,
-          "total": 2982626111,
-          "last_updated": 1796692196,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 107527,
-          "bs_estimate": 3006134490,
-          "bs_estimate_human": "3.01b",
-          "last_updated": 1795794295,
-          "fair_fight": 44.13
+          "bss_public": 177295,
+          "bs_estimate": 8172714427,
+          "bs_estimate_human": "8.17b",
+          "last_updated": 1796408739,
+          "fair_fight": 69.07
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 2982626111,
-          "bs_estimate_human": "2.98b",
-          "last_updated": 1796692196,
-          "source": "tornstats",
-          "fair_fight": 44.4
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2380983,
-      "fair_fight": 74.04,
-      "bs_estimate": 8516485340,
-      "bs_estimate_human": "8.52b",
-      "bss_public": 182099,
-      "last_updated": 1796692210,
-      "source": "spies",
+      "player_id": 1197027,
+      "fair_fight": 53.02,
+      "bs_estimate": 4774158233,
+      "bs_estimate_human": "4.77b",
+      "bss_public": 135507,
+      "last_updated": 1796408837,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 2861210481,
-          "speed": 2755445729,
-          "defense": 1356559669,
-          "dexterity": 1543269461,
-          "total": 8516485340,
-          "last_updated": 1796692210,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 183886,
-          "bs_estimate": 8791655859,
-          "bs_estimate_human": "8.79b",
-          "last_updated": 1795606595,
-          "fair_fight": 74.76
+          "bss_public": 135507,
+          "bs_estimate": 4774158233,
+          "bs_estimate_human": "4.77b",
+          "last_updated": 1796408837,
+          "fair_fight": 53.02
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 8516485340,
-          "bs_estimate_human": "8.52b",
-          "last_updated": 1796692210,
-          "source": "tornstats",
-          "fair_fight": 74.04
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2396675,
-      "fair_fight": 57.22,
-      "bs_estimate": 5655438310,
-      "bs_estimate_human": "5.66b",
-      "bss_public": 140158,
-      "last_updated": 1796692248,
-      "source": "spies",
+      "player_id": 1208196,
+      "fair_fight": 87.28,
+      "bs_estimate": 13130928954,
+      "bs_estimate_human": "13.1b",
+      "bss_public": 224730,
+      "last_updated": 1793498072,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 2767574322,
-          "speed": 1512275047,
-          "defense": 1164069558,
-          "dexterity": 211519383,
-          "total": 5655438310,
-          "last_updated": 1796692248,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 137639,
-          "bs_estimate": 4925568524,
-          "bs_estimate_human": "4.93b",
-          "last_updated": 1793728139,
-          "fair_fight": 56.21
+          "bss_public": 224730,
+          "bs_estimate": 13130928954,
+          "bs_estimate_human": "13.1b",
+          "last_updated": 1793498072,
+          "fair_fight": 87.28
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 5655438310,
-          "bs_estimate_human": "5.66b",
-          "last_updated": 1796692248,
-          "source": "tornstats",
-          "fair_fight": 57.22
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2427664,
-      "fair_fight": 37.92,
-      "bs_estimate": 2152637480,
-      "bs_estimate_human": "2.15b",
-      "bss_public": 92036,
-      "last_updated": 1796692222,
-      "source": "spies",
+      "player_id": 1331947,
+      "fair_fight": 67.45,
+      "bs_estimate": 7789368488,
+      "bs_estimate_human": "7.79b",
+      "bss_public": 173087,
+      "last_updated": 1797291734,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 523825232,
-          "speed": 582752378,
-          "defense": 339669858,
-          "dexterity": 706390012,
-          "total": 2152637480,
-          "last_updated": 1796692222,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 91557,
-          "bs_estimate": 2179497905,
-          "bs_estimate_human": "2.18b",
-          "last_updated": 1796336952,
-          "fair_fight": 37.73
+          "bss_public": 173087,
+          "bs_estimate": 7789368488,
+          "bs_estimate_human": "7.79b",
+          "last_updated": 1797291734,
+          "fair_fight": 67.45
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 2152637480,
-          "bs_estimate_human": "2.15b",
-          "last_updated": 1796692222,
-          "source": "tornstats",
-          "fair_fight": 37.92
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2489987,
-      "fair_fight": 59.17,
-      "bs_estimate": 5296052322,
-      "bs_estimate_human": "5.3b",
-      "bss_public": 145013,
-      "last_updated": 1796692289,
-      "source": "spies",
+      "player_id": 1399455,
+      "fair_fight": 55.2,
+      "bs_estimate": 5181898963,
+      "bs_estimate_human": "5.18b",
+      "bss_public": 141175,
+      "last_updated": 1797118827,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 1036438195,
-          "speed": 1241934739,
-          "defense": 1668764146,
-          "dexterity": 1348915242,
-          "total": 5296052322,
-          "last_updated": 1796692289,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 138480,
-          "bs_estimate": 4985944704,
-          "bs_estimate_human": "4.99b",
-          "last_updated": 1795829387,
-          "fair_fight": 56.55
+          "bss_public": 141175,
+          "bs_estimate": 5181898963,
+          "bs_estimate_human": "5.18b",
+          "last_updated": 1797118827,
+          "fair_fight": 55.2
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 5296052322,
-          "bs_estimate_human": "5.3b",
-          "last_updated": 1796692289,
-          "source": "tornstats",
-          "fair_fight": 59.17
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2504699,
-      "fair_fight": 44.04,
-      "bs_estimate": 3288307956,
-      "bs_estimate_human": "3.29b",
-      "bss_public": 107298,
-      "last_updated": 1796692523,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 928475355,
-          "speed": 928639548,
-          "defense": 1334778819,
-          "dexterity": 96414234,
-          "total": 3288307956,
-          "last_updated": 1796692523,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 107231,
-          "bs_estimate": 2989606714,
-          "bs_estimate_human": "2.99b",
-          "last_updated": 1796731187,
-          "fair_fight": 44.01
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3288307956,
-          "bs_estimate_human": "3.29b",
-          "last_updated": 1796692523,
-          "source": "tornstats",
-          "fair_fight": 44.04
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2548704,
-      "fair_fight": 48.75,
-      "bs_estimate": 3560734489,
-      "bs_estimate_human": "3.56b",
-      "bss_public": 119042,
-      "last_updated": 1796692476,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1115549492,
-          "speed": 809753052,
-          "defense": 839517772,
-          "dexterity": 795914173,
-          "total": 3560734489,
-          "last_updated": 1796692476,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 117856,
-          "bs_estimate": 3611409552,
-          "bs_estimate_human": "3.61b",
-          "last_updated": 1795266979,
-          "fair_fight": 48.27
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3560734489,
-          "bs_estimate_human": "3.56b",
-          "last_updated": 1796692476,
-          "source": "tornstats",
-          "fair_fight": 48.75
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2548829,
-      "fair_fight": 44.27,
-      "bs_estimate": 2966511805,
-      "bs_estimate_human": "2.97b",
-      "bss_public": 107862,
-      "last_updated": 1796692290,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 996087352,
-          "speed": 626300412,
-          "defense": 474926347,
-          "dexterity": 869197694,
-          "total": 2966511805,
-          "last_updated": 1796692290,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 106211,
-          "bs_estimate": 2933001896,
-          "bs_estimate_human": "2.93b",
-          "last_updated": 1796382212,
-          "fair_fight": 43.6
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 2966511805,
-          "bs_estimate_human": "2.97b",
-          "last_updated": 1796692290,
-          "source": "tornstats",
-          "fair_fight": 44.27
-        }
+        "spies": null
       },
       "premium_insights_available": false
     },
     {
-      "player_id": 2574590,
-      "fair_fight": 42.58,
-      "bs_estimate": 3606444779,
-      "bs_estimate_human": "3.61b",
-      "bss_public": 103655,
-      "last_updated": 1796692719,
-      "source": "spies",
+      "player_id": 1435169,
+      "fair_fight": 41.34,
+      "bs_estimate": 2870541824,
+      "bs_estimate_human": "2.87b",
+      "bss_public": 105074,
+      "last_updated": 1797109224,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 1002809305,
-          "speed": 1030669151,
-          "defense": 50032,
-          "dexterity": 1572916291,
-          "total": 3606444779,
-          "last_updated": 1796692719,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 103721,
-          "bs_estimate": 2797091919,
-          "bs_estimate_human": "2.8b",
-          "last_updated": 1796752857,
-          "fair_fight": 42.6
+          "bss_public": 105074,
+          "bs_estimate": 2870541824,
+          "bs_estimate_human": "2.87b",
+          "last_updated": 1797109224,
+          "fair_fight": 41.34
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 3606444779,
-          "bs_estimate_human": "3.61b",
-          "last_updated": 1796692719,
-          "source": "tornstats",
-          "fair_fight": 42.58
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 2634941,
-      "fair_fight": 49.1,
-      "bs_estimate": 3627446540,
-      "bs_estimate_human": "3.63b",
-      "bss_public": 119921,
-      "last_updated": 1796692388,
-      "source": "spies",
+      "player_id": 1478150,
+      "fair_fight": 27.98,
+      "bs_estimate": 1284175839,
+      "bs_estimate_human": "1.28b",
+      "bss_public": 70279,
+      "last_updated": 1796434106,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 861288711,
-          "speed": 702093981,
-          "defense": 1183515133,
-          "dexterity": 880548715,
-          "total": 3627446540,
-          "last_updated": 1796692388,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 121015,
-          "bs_estimate": 3807603859,
-          "bs_estimate_human": "3.81b",
-          "last_updated": 1796723703,
-          "fair_fight": 49.54
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3627446540,
-          "bs_estimate_human": "3.63b",
-          "last_updated": 1796692388,
-          "source": "tornstats",
-          "fair_fight": 49.1
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2658122,
-      "fair_fight": 22.02,
-      "bs_estimate": 1102776525,
-      "bs_estimate_human": "1.1b",
-      "bss_public": 52395,
-      "last_updated": 1796692420,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 535814735,
-          "speed": 549872904,
-          "defense": 6367565,
-          "dexterity": 10721321,
-          "total": 1102776525,
-          "last_updated": 1796692420,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 52251,
-          "bs_estimate": 709843420,
-          "bs_estimate_human": "710m",
-          "last_updated": 1796674299,
-          "fair_fight": 21.96
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 1102776525,
-          "bs_estimate_human": "1.1b",
-          "last_updated": 1796692420,
-          "source": "tornstats",
-          "fair_fight": 22.02
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2669746,
-      "fair_fight": 53.3,
-      "bs_estimate": 4637142983,
-      "bs_estimate_human": "4.64b",
-      "bss_public": 130395,
-      "last_updated": 1796692402,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1127989962,
-          "speed": 898348902,
-          "defense": 387510136,
-          "dexterity": 2223293983,
-          "total": 4637142983,
-          "last_updated": 1796692402,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 129840,
-          "bs_estimate": 4383190656,
-          "bs_estimate_human": "4.38b",
-          "last_updated": 1795793781,
-          "fair_fight": 53.08
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 4637142983,
-          "bs_estimate_human": "4.64b",
-          "last_updated": 1796692402,
-          "source": "tornstats",
-          "fair_fight": 53.3
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2678523,
-      "fair_fight": 45.39,
-      "bs_estimate": 3099278633,
-      "bs_estimate_human": "3.1b",
-      "bss_public": 110657,
-      "last_updated": 1796692437,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1077128730,
-          "speed": 742978851,
-          "defense": 635326007,
-          "dexterity": 643845045,
-          "total": 3099278633,
-          "last_updated": 1796692437,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 107422,
-          "bs_estimate": 3000266382,
-          "bs_estimate_human": "3b",
-          "last_updated": 1796821340,
-          "fair_fight": 44.09
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3099278633,
-          "bs_estimate_human": "3.1b",
-          "last_updated": 1796692437,
-          "source": "tornstats",
-          "fair_fight": 45.39
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2682541,
-      "fair_fight": 22.89,
-      "bs_estimate": 1209924096,
-      "bs_estimate_human": "1.21b",
-      "bss_public": 54562,
-      "last_updated": 1796692420,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 100334274,
-          "speed": 101270049,
-          "defense": 1000161616,
-          "dexterity": 8158157,
-          "total": 1209924096,
-          "last_updated": 1796692420,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 54064,
-          "bs_estimate": 759958185,
-          "bs_estimate_human": "760m",
-          "last_updated": 1795806028,
-          "fair_fight": 22.69
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 1209924096,
-          "bs_estimate_human": "1.21b",
-          "last_updated": 1796692420,
-          "source": "tornstats",
-          "fair_fight": 22.89
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2696029,
-      "fair_fight": 76.29,
-      "bs_estimate": 9219764398,
-      "bs_estimate_human": "9.22b",
-      "bss_public": 187710,
-      "last_updated": 1796705549,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 2560032098,
-          "speed": 2562607904,
-          "defense": 893309859,
-          "dexterity": 3203814537,
-          "total": 9219764398,
-          "last_updated": 1796705549,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 188469,
-          "bs_estimate": 9235346630,
-          "bs_estimate_human": "9.24b",
-          "last_updated": 1796617126,
-          "fair_fight": 76.6
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 9219764398,
-          "bs_estimate_human": "9.22b",
-          "last_updated": 1796705549,
-          "source": "tornstats",
-          "fair_fight": 76.29
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2696285,
-      "fair_fight": 52.55,
-      "bs_estimate": 4365857712,
-      "bs_estimate_human": "4.37b",
-      "bss_public": 128511,
-      "last_updated": 1796692442,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 800666503,
-          "speed": 955539330,
-          "defense": 2011946757,
-          "dexterity": 597705122,
-          "total": 4365857712,
-          "last_updated": 1796692442,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 128166,
-          "bs_estimate": 4270896125,
-          "bs_estimate_human": "4.27b",
-          "last_updated": 1795803659,
-          "fair_fight": 52.41
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 4365857712,
-          "bs_estimate_human": "4.37b",
-          "last_updated": 1796692442,
-          "source": "tornstats",
-          "fair_fight": 52.55
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2727380,
-      "fair_fight": 22.74,
-      "bs_estimate": 748490972,
-      "bs_estimate_human": "748m",
-      "bss_public": 54188,
-      "last_updated": 1796692460,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 256450560,
-          "speed": 176603121,
-          "defense": 200183926,
-          "dexterity": 115253365,
-          "total": 748490972,
-          "last_updated": 1796692460,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 54245,
-          "bs_estimate": 765055207,
-          "bs_estimate_human": "765m",
-          "last_updated": 1796578077,
-          "fair_fight": 22.76
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 748490972,
-          "bs_estimate_human": "748m",
-          "last_updated": 1796692460,
-          "source": "tornstats",
-          "fair_fight": 22.74
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2737505,
-      "fair_fight": 45.71,
-      "bs_estimate": 3273464718,
-      "bs_estimate_human": "3.27b",
-      "bss_public": 111451,
-      "last_updated": 1796692477,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 923753020,
-          "speed": 907704146,
-          "defense": 1154790651,
-          "dexterity": 287216901,
-          "total": 3273464718,
-          "last_updated": 1796692477,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 110505,
-          "bs_estimate": 3174952307,
-          "bs_estimate_human": "3.17b",
-          "last_updated": 1795788016,
-          "fair_fight": 45.33
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3273464718,
-          "bs_estimate_human": "3.27b",
-          "last_updated": 1796692477,
-          "source": "tornstats",
-          "fair_fight": 45.71
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2747526,
-      "fair_fight": 56.9,
-      "bs_estimate": 5011383636,
-      "bs_estimate_human": "5.01b",
-      "bss_public": 139362,
-      "last_updated": 1796692484,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1150883157,
-          "speed": 749893509,
-          "defense": 1112261679,
-          "dexterity": 1998345291,
-          "total": 5011383636,
-          "last_updated": 1796692484,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 138304,
-          "bs_estimate": 4973279068,
-          "bs_estimate_human": "4.97b",
-          "last_updated": 1795803762,
-          "fair_fight": 56.48
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 5011383636,
-          "bs_estimate_human": "5.01b",
-          "last_updated": 1796692484,
-          "source": "tornstats",
-          "fair_fight": 56.9
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2789056,
-      "fair_fight": 37.37,
-      "bs_estimate": 2065093458,
-      "bs_estimate_human": "2.07b",
-      "bss_public": 90671,
-      "last_updated": 1796692522,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 459515629,
-          "speed": 458189137,
-          "defense": 509911332,
-          "dexterity": 637477360,
-          "total": 2065093458,
-          "last_updated": 1796692522,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 90508,
-          "bs_estimate": 2129841497,
-          "bs_estimate_human": "2.13b",
-          "last_updated": 1796372743,
-          "fair_fight": 37.3
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 2065093458,
-          "bs_estimate_human": "2.07b",
-          "last_updated": 1796692522,
-          "source": "tornstats",
-          "fair_fight": 37.37
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2798434,
-      "fair_fight": 23.73,
-      "bs_estimate": 827123392,
-      "bs_estimate_human": "827m",
-      "bss_public": 56678,
-      "last_updated": 1796692559,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 328569185,
-          "speed": 200044435,
-          "defense": 162975380,
-          "dexterity": 135534392,
-          "total": 827123392,
-          "last_updated": 1796692559,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 56839,
-          "bs_estimate": 839974700,
-          "bs_estimate_human": "840m",
-          "last_updated": 1796668463,
-          "fair_fight": 23.8
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 827123392,
-          "bs_estimate_human": "827m",
-          "last_updated": 1796692559,
-          "source": "tornstats",
-          "fair_fight": 23.73
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2803762,
-      "fair_fight": 47.58,
-      "bs_estimate": 3373658681,
-      "bs_estimate_human": "3.37b",
-      "bss_public": 116131,
-      "last_updated": 1796692534,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 909091860,
-          "speed": 794493609,
-          "defense": 843624281,
-          "dexterity": 826448931,
-          "total": 3373658681,
-          "last_updated": 1796692534,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 115692,
-          "bs_estimate": 3480006105,
-          "bs_estimate_human": "3.48b",
-          "last_updated": 1795870146,
-          "fair_fight": 47.41
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3373658681,
-          "bs_estimate_human": "3.37b",
-          "last_updated": 1796692534,
-          "source": "tornstats",
-          "fair_fight": 47.58
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2867258,
-      "fair_fight": 41.49,
-      "bs_estimate": 3372936096,
-      "bs_estimate_human": "3.37b",
-      "bss_public": 100930,
-      "last_updated": 1796692600,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1022865867,
-          "speed": 1031880266,
-          "defense": 272571,
-          "dexterity": 1317917392,
-          "total": 3372936096,
-          "last_updated": 1796692600,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 100495,
-          "bs_estimate": 2625803707,
-          "bs_estimate_human": "2.63b",
-          "last_updated": 1795944723,
-          "fair_fight": 41.31
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3372936096,
-          "bs_estimate_human": "3.37b",
-          "last_updated": 1796692600,
-          "source": "tornstats",
-          "fair_fight": 41.49
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2868865,
-      "fair_fight": 35.2,
-      "bs_estimate": 1818145703,
-      "bs_estimate_human": "1.82b",
-      "bss_public": 85271,
-      "last_updated": 1796730134,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 463886108,
-          "speed": 456672428,
-          "defense": 463952778,
-          "dexterity": 433634389,
-          "total": 1818145703,
-          "last_updated": 1796730134,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 85243,
-          "bs_estimate": 1889255953,
-          "bs_estimate_human": "1.89b",
-          "last_updated": 1796652687,
-          "fair_fight": 35.19
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 1818145703,
-          "bs_estimate_human": "1.82b",
-          "last_updated": 1796730134,
-          "source": "tornstats",
-          "fair_fight": 35.2
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2875751,
-      "fair_fight": 43.51,
-      "bs_estimate": 3769617764,
-      "bs_estimate_human": "3.77b",
-      "bss_public": 105987,
-      "last_updated": 1796692595,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 1713875827,
-          "speed": 1125573305,
-          "defense": 929871622,
-          "dexterity": 297010,
-          "total": 3769617764,
-          "last_updated": 1796692595,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 102053,
-          "bs_estimate": 2707851850,
-          "bs_estimate_human": "2.71b",
-          "last_updated": 1796464263,
-          "fair_fight": 41.94
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 3769617764,
-          "bs_estimate_human": "3.77b",
-          "last_updated": 1796692595,
-          "source": "tornstats",
-          "fair_fight": 43.51
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 2878492,
-      "fair_fight": 35.41,
-      "bs_estimate": 1841814926,
-      "bs_estimate_human": "1.84b",
-      "bss_public": 85783,
-      "last_updated": 1796692613,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 503294141,
-          "speed": 436939186,
-          "defense": 424426092,
-          "dexterity": 477155507,
-          "total": 1841814926,
-          "last_updated": 1796692613,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 84604,
-          "bs_estimate": 1861037572,
-          "bs_estimate_human": "1.86b",
-          "last_updated": 1796007281,
-          "fair_fight": 34.94
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 1841814926,
-          "bs_estimate_human": "1.84b",
-          "last_updated": 1796692613,
-          "source": "tornstats",
-          "fair_fight": 35.41
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3030967,
-      "fair_fight": 42.66,
-      "bs_estimate": 2725396674,
-      "bs_estimate_human": "2.73b",
-      "bss_public": 103856,
-      "last_updated": 1796692688,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 576406242,
-          "speed": 576614604,
-          "defense": 931839609,
-          "dexterity": 640536219,
-          "total": 2725396674,
-          "last_updated": 1796692688,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 100460,
-          "bs_estimate": 2623975016,
-          "bs_estimate_human": "2.62b",
-          "last_updated": 1793552142,
-          "fair_fight": 41.3
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 2725396674,
-          "bs_estimate_human": "2.73b",
-          "last_updated": 1796692688,
-          "source": "tornstats",
-          "fair_fight": 42.66
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3097570,
-      "fair_fight": 17.67,
-      "bs_estimate": 504981379,
-      "bs_estimate_human": "505m",
-      "bss_public": 41553,
-      "last_updated": 1796692694,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 165397718,
-          "speed": 105681389,
-          "defense": 221428260,
-          "dexterity": 12474012,
-          "total": 504981379,
-          "last_updated": 1796692694,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 40880,
-          "bs_estimate": 434505344,
-          "bs_estimate_human": "435m",
-          "last_updated": 1795471918,
-          "fair_fight": 17.4
-        },
-        "premium": null,
-        "spies": {
-          "bs_estimate": 504981379,
-          "bs_estimate_human": "505m",
-          "last_updated": 1796692694,
-          "source": "tornstats",
-          "fair_fight": 17.67
-        }
-      },
-      "premium_insights_available": true
-    },
-    {
-      "player_id": 3109637,
-      "fair_fight": 29.13,
-      "bs_estimate": 1247408018,
-      "bs_estimate_human": "1.25b",
-      "bss_public": 70124,
-      "last_updated": 1796692703,
-      "source": "spies",
-      "distribution": null,
-      "spies": [
-        {
-          "strength": 387946151,
-          "speed": 300119458,
-          "defense": 358734369,
-          "dexterity": 200608040,
-          "total": 1247408018,
-          "last_updated": 1796692703,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
-      "available_estimates": {
-        "bss": {
-          "bss_public": 70210,
-          "bs_estimate": 1281655466,
+          "bss_public": 70279,
+          "bs_estimate": 1284175839,
           "bs_estimate_human": "1.28b",
-          "last_updated": 1796656600,
-          "fair_fight": 29.16
+          "last_updated": 1796434106,
+          "fair_fight": 27.98
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 1247408018,
-          "bs_estimate_human": "1.25b",
-          "last_updated": 1796692703,
-          "source": "tornstats",
-          "fair_fight": 29.13
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3169335,
-      "fair_fight": 36.67,
-      "bs_estimate": 2016762889,
-      "bs_estimate_human": "2.02b",
-      "bss_public": 88931,
-      "last_updated": 1796692745,
+      "player_id": 1510489,
+      "fair_fight": 107.99,
+      "bs_estimate": 20193565268,
+      "bs_estimate_human": "20.2b",
+      "bss_public": 278689,
+      "last_updated": 1797110805,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 278689,
+          "bs_estimate": 20193565268,
+          "bs_estimate_human": "20.2b",
+          "last_updated": 1797110805,
+          "fair_fight": 107.99
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 1558976,
+      "fair_fight": 37.41,
+      "bs_estimate": 2338997207,
+      "bs_estimate_human": "2.34b",
+      "bss_public": 94848,
+      "last_updated": 1797122765,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 94848,
+          "bs_estimate": 2338997207,
+          "bs_estimate_human": "2.34b",
+          "last_updated": 1797122765,
+          "fair_fight": 37.41
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 1586100,
+      "fair_fight": 39.67,
+      "bs_estimate": 2637627159,
+      "bs_estimate_human": "2.64b",
+      "bss_public": 100721,
+      "last_updated": 1797118797,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 100721,
+          "bs_estimate": 2637627159,
+          "bs_estimate_human": "2.64b",
+          "last_updated": 1797118797,
+          "fair_fight": 39.67
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 1753968,
+      "fair_fight": 18.79,
+      "bs_estimate": 558539748,
+      "bs_estimate_human": "559m",
+      "bss_public": 46349,
+      "last_updated": 1797120129,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 46349,
+          "bs_estimate": 558539748,
+          "bs_estimate_human": "559m",
+          "last_updated": 1797120129,
+          "fair_fight": 18.79
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 1821307,
+      "fair_fight": 62.49,
+      "bs_estimate": 6669568508,
+      "bs_estimate_human": "6.67b",
+      "bss_public": 160163,
+      "last_updated": 1797125033,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 160163,
+          "bs_estimate": 6669568508,
+          "bs_estimate_human": "6.67b",
+          "last_updated": 1797125033,
+          "fair_fight": 62.49
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 1834213,
+      "fair_fight": 53.02,
+      "bs_estimate": 4774158233,
+      "bs_estimate_human": "4.77b",
+      "bss_public": 135507,
+      "last_updated": 1796421971,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 135507,
+          "bs_estimate": 4774158233,
+          "bs_estimate_human": "4.77b",
+          "last_updated": 1796421971,
+          "fair_fight": 53.02
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 1852368,
+      "fair_fight": 42.67,
+      "bs_estimate": 3062872896,
+      "bs_estimate_human": "3.06b",
+      "bss_public": 108537,
+      "last_updated": 1797112461,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 108537,
+          "bs_estimate": 3062872896,
+          "bs_estimate_human": "3.06b",
+          "last_updated": 1797112461,
+          "fair_fight": 42.67
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 1927053,
+      "fair_fight": 9.56,
+      "bs_estimate": 129191057,
+      "bs_estimate_human": "129m",
+      "bss_public": 22291,
+      "last_updated": 1797118021,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 22291,
+          "bs_estimate": 129191057,
+          "bs_estimate_human": "129m",
+          "last_updated": 1797118021,
+          "fair_fight": 9.56
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 1939334,
+      "fair_fight": 62.31,
+      "bs_estimate": 6630066910,
+      "bs_estimate_human": "6.63b",
+      "bss_public": 159688,
+      "last_updated": 1794046633,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 159688,
+          "bs_estimate": 6630066910,
+          "bs_estimate_human": "6.63b",
+          "last_updated": 1794046633,
+          "fair_fight": 62.31
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 1951098,
+      "fair_fight": 42.67,
+      "bs_estimate": 3062872896,
+      "bs_estimate_human": "3.06b",
+      "bss_public": 108537,
+      "last_updated": 1797114849,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 108537,
+          "bs_estimate": 3062872896,
+          "bs_estimate_human": "3.06b",
+          "last_updated": 1797114849,
+          "fair_fight": 42.67
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 1980547,
+      "fair_fight": 65.99,
+      "bs_estimate": 7451543129,
+      "bs_estimate_human": "7.45b",
+      "bss_public": 169292,
+      "last_updated": 1793112376,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 169292,
+          "bs_estimate": 7451543129,
+          "bs_estimate_human": "7.45b",
+          "last_updated": 1793112376,
+          "fair_fight": 65.99
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2081105,
+      "fair_fight": 124.28,
+      "bs_estimate": 26810026219,
+      "bs_estimate_human": "26.8b",
+      "bss_public": 321116,
+      "last_updated": 1797110327,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 321116,
+          "bs_estimate": 26810026219,
+          "bs_estimate_human": "26.8b",
+          "last_updated": 1797110327,
+          "fair_fight": 124.28
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2081109,
+      "fair_fight": 117.38,
+      "bs_estimate": 23891457709,
+      "bs_estimate_human": "23.9b",
+      "bss_public": 303134,
+      "last_updated": 1797112162,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 303134,
+          "bs_estimate": 23891457709,
+          "bs_estimate_human": "23.9b",
+          "last_updated": 1797112162,
+          "fair_fight": 117.38
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2081738,
+      "fair_fight": 50.44,
+      "bs_estimate": 4312651637,
+      "bs_estimate_human": "4.31b",
+      "bss_public": 128791,
+      "last_updated": 1797124837,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 128791,
+          "bs_estimate": 4312651637,
+          "bs_estimate_human": "4.31b",
+          "last_updated": 1797124837,
+          "fair_fight": 50.44
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2098466,
+      "fair_fight": 34.09,
+      "bs_estimate": 1931511005,
+      "bs_estimate_human": "1.93b",
+      "bss_public": 86191,
+      "last_updated": 1797111700,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 86191,
+          "bs_estimate": 1931511005,
+          "bs_estimate_human": "1.93b",
+          "last_updated": 1797111700,
+          "fair_fight": 34.09
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2160737,
+      "fair_fight": 60.01,
+      "bs_estimate": 6143678050,
+      "bs_estimate_human": "6.14b",
+      "bss_public": 153719,
+      "last_updated": 1793077929,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 153719,
+          "bs_estimate": 6143678050,
+          "bs_estimate_human": "6.14b",
+          "last_updated": 1793077929,
+          "fair_fight": 60.01
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2173157,
+      "fair_fight": 98.62,
+      "bs_estimate": 18672809810,
+      "bs_estimate_human": "18.7b",
+      "bss_public": 254275,
+      "last_updated": 1781571930,
       "source": "spies",
       "distribution": null,
       "spies": [
         {
-          "strength": 400538983,
-          "speed": 370238268,
-          "defense": 745461230,
-          "dexterity": 500524408,
-          "total": 2016762889,
-          "last_updated": 1796692745,
+          "strength": 2518453687,
+          "speed": 2576078323,
+          "defense": 2160526853,
+          "dexterity": 11417750947,
+          "total": 18672809810,
+          "last_updated": 1781571930,
           "source": "tornstats",
           "source_faction_id": 41853
         }
       ],
       "available_estimates": {
         "bss": {
-          "bss_public": 87254,
-          "bs_estimate": 1979447734,
-          "bs_estimate_human": "1.98b",
-          "last_updated": 1795215893,
-          "fair_fight": 36
+          "bss_public": 264585,
+          "bs_estimate": 18201357779,
+          "bs_estimate_human": "18.2b",
+          "last_updated": 1797115991,
+          "fair_fight": 102.58
         },
         "premium": null,
         "spies": {
-          "bs_estimate": 2016762889,
-          "bs_estimate_human": "2.02b",
-          "last_updated": 1796692745,
+          "bs_estimate": 18672809810,
+          "bs_estimate_human": "18.7b",
+          "last_updated": 1781571930,
           "source": "tornstats",
-          "fair_fight": 36.67
+          "fair_fight": 98.62
         }
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3179716,
-      "fair_fight": 37.32,
-      "bs_estimate": 2055266831,
-      "bs_estimate_human": "2.06b",
-      "bss_public": 90546,
-      "last_updated": 1796692750,
-      "source": "spies",
+      "player_id": 2197403,
+      "fair_fight": 49.81,
+      "bs_estimate": 4202790696,
+      "bs_estimate_human": "4.2b",
+      "bss_public": 127140,
+      "last_updated": 1797125702,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 602066030,
-          "speed": 481731939,
-          "defense": 513604981,
-          "dexterity": 457863881,
-          "total": 2055266831,
-          "last_updated": 1796692750,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 89083,
-          "bs_estimate": 2063303031,
-          "bs_estimate_human": "2.06b",
-          "last_updated": 1795206283,
-          "fair_fight": 36.73
+          "bss_public": 127140,
+          "bs_estimate": 4202790696,
+          "bs_estimate_human": "4.2b",
+          "last_updated": 1797125702,
+          "fair_fight": 49.81
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 2055266831,
-          "bs_estimate_human": "2.06b",
-          "last_updated": 1796692750,
-          "source": "tornstats",
-          "fair_fight": 37.32
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3250340,
-      "fair_fight": 29.62,
-      "bs_estimate": 1289964022,
-      "bs_estimate_human": "1.29b",
-      "bss_public": 71346,
-      "last_updated": 1796716535,
-      "source": "spies",
+      "player_id": 2216424,
+      "fair_fight": 7.45,
+      "bs_estimate": 73338727,
+      "bs_estimate_human": "73.3m",
+      "bss_public": 16795,
+      "last_updated": 1796533346,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 360421230,
-          "speed": 259748075,
-          "defense": 242649769,
-          "dexterity": 427144948,
-          "total": 1289964022,
-          "last_updated": 1796716535,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 69152,
-          "bs_estimate": 1243319767,
-          "bs_estimate_human": "1.24b",
-          "last_updated": 1795250209,
-          "fair_fight": 28.74
+          "bss_public": 16795,
+          "bs_estimate": 73338727,
+          "bs_estimate_human": "73.3m",
+          "last_updated": 1796533346,
+          "fair_fight": 7.45
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 1289964022,
-          "bs_estimate_human": "1.29b",
-          "last_updated": 1796716535,
-          "source": "tornstats",
-          "fair_fight": 29.62
-        }
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2320215,
+      "fair_fight": 59.9,
+      "bs_estimate": 6119801064,
+      "bs_estimate_human": "6.12b",
+      "bss_public": 153420,
+      "last_updated": 1796416814,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 153420,
+          "bs_estimate": 6119801064,
+          "bs_estimate_human": "6.12b",
+          "last_updated": 1796416814,
+          "fair_fight": 59.9
+        },
+        "premium": null,
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3350281,
-      "fair_fight": 28.95,
-      "bs_estimate": 1222477382,
-      "bs_estimate_human": "1.22b",
-      "bss_public": 69672,
-      "last_updated": 1796692828,
-      "source": "spies",
+      "player_id": 2320764,
+      "fair_fight": 41.1,
+      "bs_estimate": 2835951228,
+      "bs_estimate_human": "2.84b",
+      "bss_public": 104439,
+      "last_updated": 1797127338,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 381059154,
-          "speed": 234149009,
-          "defense": 308672211,
-          "dexterity": 298597008,
-          "total": 1222477382,
-          "last_updated": 1796692828,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 66345,
-          "bs_estimate": 1144431347,
-          "bs_estimate_human": "1.14b",
-          "last_updated": 1794126234,
-          "fair_fight": 27.61
+          "bss_public": 104439,
+          "bs_estimate": 2835951228,
+          "bs_estimate_human": "2.84b",
+          "last_updated": 1797127338,
+          "fair_fight": 41.1
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 1222477382,
-          "bs_estimate_human": "1.22b",
-          "last_updated": 1796692828,
-          "source": "tornstats",
-          "fair_fight": 28.95
-        }
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2398484,
+      "fair_fight": null,
+      "bs_estimate": null,
+      "bs_estimate_human": null,
+      "bss_public": null,
+      "last_updated": null,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": null,
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2402357,
+      "fair_fight": 55.52,
+      "bs_estimate": 5242713840,
+      "bs_estimate_human": "5.24b",
+      "bss_public": 142001,
+      "last_updated": 1797124873,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 142001,
+          "bs_estimate": 5242713840,
+          "bs_estimate_human": "5.24b",
+          "last_updated": 1797124873,
+          "fair_fight": 55.52
+        },
+        "premium": null,
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3580072,
-      "fair_fight": 19.4,
-      "bs_estimate": 638789388,
-      "bs_estimate_human": "639m",
-      "bss_public": 45875,
-      "last_updated": 1796732712,
-      "source": "spies",
+      "player_id": 2449401,
+      "fair_fight": 3.11,
+      "bs_estimate": 7882170,
+      "bs_estimate_human": "7.88m",
+      "bss_public": 5506,
+      "last_updated": 1797252828,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 315933116,
-          "speed": 209351699,
-          "defense": 13009502,
-          "dexterity": 100495071,
-          "total": 638789388,
-          "last_updated": 1796732712,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 44471,
-          "bs_estimate": 514194159,
-          "bs_estimate_human": "514m",
-          "last_updated": 1795984113,
-          "fair_fight": 18.84
+          "bss_public": 5506,
+          "bs_estimate": 7882170,
+          "bs_estimate_human": "7.88m",
+          "last_updated": 1797252828,
+          "fair_fight": 3.11
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 638789388,
-          "bs_estimate_human": "639m",
-          "last_updated": 1796732712,
-          "source": "tornstats",
-          "fair_fight": 19.4
-        }
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2451353,
+      "fair_fight": 81.32,
+      "bs_estimate": 11381308570,
+      "bs_estimate_human": "11.4b",
+      "bss_public": 209223,
+      "last_updated": 1793806799,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 209223,
+          "bs_estimate": 11381308570,
+          "bs_estimate_human": "11.4b",
+          "last_updated": 1793806799,
+          "fair_fight": 81.32
+        },
+        "premium": null,
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3626546,
-      "fair_fight": 22.86,
-      "bs_estimate": 795465521,
-      "bs_estimate_human": "795m",
-      "bss_public": 54496,
-      "last_updated": 1796693005,
-      "source": "spies",
+      "player_id": 2452269,
+      "fair_fight": 23.82,
+      "bs_estimate": 918671355,
+      "bs_estimate_human": "919m",
+      "bss_public": 59442,
+      "last_updated": 1797125088,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 214720134,
-          "speed": 226362708,
-          "defense": 297301044,
-          "dexterity": 57081635,
-          "total": 795465521,
-          "last_updated": 1796693005,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 52623,
-          "bs_estimate": 719986834,
-          "bs_estimate_human": "720m",
-          "last_updated": 1795284617,
-          "fair_fight": 22.11
+          "bss_public": 59442,
+          "bs_estimate": 918671355,
+          "bs_estimate_human": "919m",
+          "last_updated": 1797125088,
+          "fair_fight": 23.82
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 795465521,
-          "bs_estimate_human": "795m",
-          "last_updated": 1796693005,
-          "source": "tornstats",
-          "fair_fight": 22.86
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3627372,
-      "fair_fight": 25.89,
-      "bs_estimate": 968199448,
-      "bs_estimate_human": "968m",
-      "bss_public": 62043,
-      "last_updated": 1796693021,
-      "source": "spies",
+      "player_id": 2457103,
+      "fair_fight": 67.53,
+      "bs_estimate": 7807560156,
+      "bs_estimate_human": "7.81b",
+      "bss_public": 173289,
+      "last_updated": 1793487724,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 235609693,
-          "speed": 226408528,
-          "defense": 200974236,
-          "dexterity": 305206991,
-          "total": 968199448,
-          "last_updated": 1796693021,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 59952,
-          "bs_estimate": 934502999,
-          "bs_estimate_human": "935m",
-          "last_updated": 1795939749,
-          "fair_fight": 25.05
+          "bss_public": 173289,
+          "bs_estimate": 7807560156,
+          "bs_estimate_human": "7.81b",
+          "last_updated": 1793487724,
+          "fair_fight": 67.53
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 968199448,
-          "bs_estimate_human": "968m",
-          "last_updated": 1796693021,
-          "source": "tornstats",
-          "fair_fight": 25.89
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 3630778,
-      "fair_fight": 11.31,
-      "bs_estimate": 165116604,
-      "bs_estimate_human": "165m",
-      "bss_public": 25698,
-      "last_updated": 1796693067,
-      "source": "spies",
+      "player_id": 2468752,
+      "fair_fight": 10.21,
+      "bs_estimate": 149485566,
+      "bs_estimate_human": "149m",
+      "bss_public": 23978,
+      "last_updated": 1797122894,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 40062212,
-          "speed": 42006883,
-          "defense": 40935274,
-          "dexterity": 42112235,
-          "total": 165116604,
-          "last_updated": 1796693067,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 26078,
-          "bs_estimate": 176816142,
-          "bs_estimate_human": "177m",
-          "last_updated": 1796826870,
-          "fair_fight": 11.46
+          "bss_public": 23978,
+          "bs_estimate": 149485566,
+          "bs_estimate_human": "149m",
+          "last_updated": 1797122894,
+          "fair_fight": 10.21
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 165116604,
-          "bs_estimate_human": "165m",
-          "last_updated": 1796693067,
-          "source": "tornstats",
-          "fair_fight": 11.31
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 4013233,
-      "fair_fight": 19.52,
-      "bs_estimate": 951068735,
-      "bs_estimate_human": "951m",
-      "bss_public": 46177,
-      "last_updated": 1796693421,
-      "source": "spies",
+      "player_id": 2528360,
+      "fair_fight": 56.47,
+      "bs_estimate": 5427136918,
+      "bs_estimate_human": "5.43b",
+      "bss_public": 144477,
+      "last_updated": 1797118620,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 520080781,
-          "speed": 427096528,
-          "defense": 2868900,
-          "dexterity": 1022526,
-          "total": 951068735,
-          "last_updated": 1796693421,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 46241,
-          "bs_estimate": 555939821,
-          "bs_estimate_human": "556m",
-          "last_updated": 1796607605,
-          "fair_fight": 19.55
+          "bss_public": 144477,
+          "bs_estimate": 5427136918,
+          "bs_estimate_human": "5.43b",
+          "last_updated": 1797118620,
+          "fair_fight": 56.47
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 951068735,
-          "bs_estimate_human": "951m",
-          "last_updated": 1796693421,
-          "source": "tornstats",
-          "fair_fight": 19.52
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 4166103,
-      "fair_fight": 3.22,
-      "bs_estimate": 8084448,
-      "bs_estimate_human": "8.08m",
-      "bss_public": 5525,
-      "last_updated": 1796693576,
-      "source": "spies",
+      "player_id": 2528682,
+      "fair_fight": 61.54,
+      "bs_estimate": 6464949392,
+      "bs_estimate_human": "6.46b",
+      "bss_public": 157687,
+      "last_updated": 1797124808,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 1546663,
-          "speed": 3403648,
-          "defense": 2269424,
-          "dexterity": 864713,
-          "total": 8084448,
-          "last_updated": 1796693576,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 5574,
-          "bs_estimate": 8078064,
-          "bs_estimate_human": "8.08m",
-          "last_updated": 1796797310,
-          "fair_fight": 3.24
+          "bss_public": 157687,
+          "bs_estimate": 6464949392,
+          "bs_estimate_human": "6.46b",
+          "last_updated": 1797124808,
+          "fair_fight": 61.54
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 8084448,
-          "bs_estimate_human": "8.08m",
-          "last_updated": 1796693576,
-          "source": "tornstats",
-          "fair_fight": 3.22
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 4196484,
-      "fair_fight": 7.05,
-      "bs_estimate": 98201074,
-      "bs_estimate_human": "98.2m",
-      "bss_public": 15087,
-      "last_updated": 1796694183,
-      "source": "spies",
+      "player_id": 2531705,
+      "fair_fight": 52.35,
+      "bs_estimate": 4650808507,
+      "bs_estimate_human": "4.65b",
+      "bss_public": 133745,
+      "last_updated": 1797118420,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 78294938,
-          "speed": 17886718,
-          "defense": 1003954,
-          "dexterity": 1015464,
-          "total": 98201074,
-          "last_updated": 1796694183,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 14829,
-          "bs_estimate": 57173803,
-          "bs_estimate_human": "57.2m",
-          "last_updated": 1796602406,
-          "fair_fight": 6.95
+          "bss_public": 133745,
+          "bs_estimate": 4650808507,
+          "bs_estimate_human": "4.65b",
+          "last_updated": 1797118420,
+          "fair_fight": 52.35
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 98201074,
-          "bs_estimate_human": "98.2m",
-          "last_updated": 1796694183,
-          "source": "tornstats",
-          "fair_fight": 7.05
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 4276394,
-      "fair_fight": 4.58,
-      "bs_estimate": 35355847,
-      "bs_estimate_human": "35.4m",
-      "bss_public": 8920,
-      "last_updated": 1796693634,
-      "source": "spies",
+      "player_id": 2550185,
+      "fair_fight": 62.32,
+      "bs_estimate": 6632475223,
+      "bs_estimate_human": "6.63b",
+      "bss_public": 159717,
+      "last_updated": 1793726105,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 24468853,
-          "speed": 10629310,
-          "defense": 157530,
-          "dexterity": 100154,
-          "total": 35355847,
-          "last_updated": 1796693634,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 9317,
-          "bs_estimate": 22569687,
-          "bs_estimate_human": "22.6m",
-          "last_updated": 1796852109,
-          "fair_fight": 4.74
+          "bss_public": 159717,
+          "bs_estimate": 6632475223,
+          "bs_estimate_human": "6.63b",
+          "last_updated": 1793726105,
+          "fair_fight": 62.32
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 35355847,
-          "bs_estimate_human": "35.4m",
-          "last_updated": 1796693634,
-          "source": "tornstats",
-          "fair_fight": 4.58
-        }
+        "spies": null
       },
       "premium_insights_available": true
     },
     {
-      "player_id": 4438239,
-      "fair_fight": 1.39,
-      "bs_estimate": 263389,
-      "bs_estimate_human": "263k",
-      "bss_public": 976,
-      "last_updated": 1796693976,
-      "source": "spies",
+      "player_id": 2551154,
+      "fair_fight": 30.25,
+      "bs_estimate": 1509595153,
+      "bs_estimate_human": "1.51b",
+      "bss_public": 76198,
+      "last_updated": 1797127173,
+      "source": "bss",
       "distribution": null,
-      "spies": [
-        {
-          "strength": 53425,
-          "speed": 91083,
-          "defense": 104662,
-          "dexterity": 14219,
-          "total": 263389,
-          "last_updated": 1796693976,
-          "source": "tornstats",
-          "source_faction_id": 41853
-        }
-      ],
+      "spies": [],
       "available_estimates": {
         "bss": {
-          "bss_public": 984,
-          "bs_estimate": 251747,
-          "bs_estimate_human": "252k",
-          "last_updated": 1796828882,
-          "fair_fight": 1.39
+          "bss_public": 76198,
+          "bs_estimate": 1509595153,
+          "bs_estimate_human": "1.51b",
+          "last_updated": 1797127173,
+          "fair_fight": 30.25
         },
         "premium": null,
-        "spies": {
-          "bs_estimate": 263389,
-          "bs_estimate_human": "263k",
-          "last_updated": 1796693976,
-          "source": "tornstats",
-          "fair_fight": 1.39
-        }
+        "spies": null
       },
       "premium_insights_available": true
+    },
+    {
+      "player_id": 2554526,
+      "fair_fight": 59.83,
+      "bs_estimate": 6104572875,
+      "bs_estimate_human": "6.1b",
+      "bss_public": 153229,
+      "last_updated": 1797120784,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 153229,
+          "bs_estimate": 6104572875,
+          "bs_estimate_human": "6.1b",
+          "last_updated": 1797120784,
+          "fair_fight": 59.83
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2566927,
+      "fair_fight": 50.94,
+      "bs_estimate": 4399747879,
+      "bs_estimate_human": "4.4b",
+      "bss_public": 130085,
+      "last_updated": 1797127068,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 130085,
+          "bs_estimate": 4399747879,
+          "bs_estimate_human": "4.4b",
+          "last_updated": 1797127068,
+          "fair_fight": 50.94
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2569790,
+      "fair_fight": 49.64,
+      "bs_estimate": 4172697323,
+      "bs_estimate_human": "4.17b",
+      "bss_public": 126684,
+      "last_updated": 1797199315,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 126684,
+          "bs_estimate": 4172697323,
+          "bs_estimate_human": "4.17b",
+          "last_updated": 1797199315,
+          "fair_fight": 49.64
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2596851,
+      "fair_fight": 33.73,
+      "bs_estimate": 1889832240,
+      "bs_estimate_human": "1.89b",
+      "bss_public": 85256,
+      "last_updated": 1797123405,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 85256,
+          "bs_estimate": 1889832240,
+          "bs_estimate_human": "1.89b",
+          "last_updated": 1797123405,
+          "fair_fight": 33.73
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2603171,
+      "fair_fight": 55.82,
+      "bs_estimate": 5300913116,
+      "bs_estimate_human": "5.3b",
+      "bss_public": 142787,
+      "last_updated": 1797228659,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 142787,
+          "bs_estimate": 5300913116,
+          "bs_estimate_human": "5.3b",
+          "last_updated": 1797228659,
+          "fair_fight": 55.82
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2607273,
+      "fair_fight": 42.26,
+      "bs_estimate": 3003730667,
+      "bs_estimate_human": "3b",
+      "bss_public": 107484,
+      "last_updated": 1795248768,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 107484,
+          "bs_estimate": 3003730667,
+          "bs_estimate_human": "3b",
+          "last_updated": 1795248768,
+          "fair_fight": 42.26
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2615465,
+      "fair_fight": 41.82,
+      "bs_estimate": 2939135598,
+      "bs_estimate_human": "2.94b",
+      "bss_public": 106322,
+      "last_updated": 1796443033,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 106322,
+          "bs_estimate": 2939135598,
+          "bs_estimate_human": "2.94b",
+          "last_updated": 1796443033,
+          "fair_fight": 41.82
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2618002,
+      "fair_fight": 12.21,
+      "bs_estimate": 221686400,
+      "bs_estimate_human": "222m",
+      "bss_public": 29200,
+      "last_updated": 1797120149,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 29200,
+          "bs_estimate": 221686400,
+          "bs_estimate_human": "222m",
+          "last_updated": 1797120149,
+          "fair_fight": 12.21
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2622522,
+      "fair_fight": 43.29,
+      "bs_estimate": 3155044091,
+      "bs_estimate_human": "3.16b",
+      "bss_public": 110158,
+      "last_updated": 1797109449,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 110158,
+          "bs_estimate": 3155044091,
+          "bs_estimate_human": "3.16b",
+          "last_updated": 1797109449,
+          "fair_fight": 43.29
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2630069,
+      "fair_fight": 54.69,
+      "bs_estimate": 5085449467,
+      "bs_estimate_human": "5.09b",
+      "bss_public": 139855,
+      "last_updated": 1796416678,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 139855,
+          "bs_estimate": 5085449467,
+          "bs_estimate_human": "5.09b",
+          "last_updated": 1796416678,
+          "fair_fight": 54.69
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2638294,
+      "fair_fight": 3.67,
+      "bs_estimate": 12565879,
+      "bs_estimate_human": "12.6m",
+      "bss_public": 6952,
+      "last_updated": 1797120175,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 6952,
+          "bs_estimate": 12565879,
+          "bs_estimate_human": "12.6m",
+          "last_updated": 1797120175,
+          "fair_fight": 3.67
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2655726,
+      "fair_fight": 57.22,
+      "bs_estimate": 5576452804,
+      "bs_estimate_human": "5.58b",
+      "bss_public": 146451,
+      "last_updated": 1794032834,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 146451,
+          "bs_estimate": 5576452804,
+          "bs_estimate_human": "5.58b",
+          "last_updated": 1794032834,
+          "fair_fight": 57.22
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2656053,
+      "fair_fight": 29.69,
+      "bs_estimate": 1451678094,
+      "bs_estimate_human": "1.45b",
+      "bss_public": 74722,
+      "last_updated": 1796438797,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 74722,
+          "bs_estimate": 1451678094,
+          "bs_estimate_human": "1.45b",
+          "last_updated": 1796438797,
+          "fair_fight": 29.69
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2675509,
+      "fair_fight": 54.61,
+      "bs_estimate": 5070769706,
+      "bs_estimate_human": "5.07b",
+      "bss_public": 139653,
+      "last_updated": 1796839519,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 139653,
+          "bs_estimate": 5070769706,
+          "bs_estimate_human": "5.07b",
+          "last_updated": 1796839519,
+          "fair_fight": 54.61
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2697676,
+      "fair_fight": 53.3,
+      "bs_estimate": 4824672654,
+      "bs_estimate_human": "4.82b",
+      "bss_public": 136222,
+      "last_updated": 1797118523,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 136222,
+          "bs_estimate": 4824672654,
+          "bs_estimate_human": "4.82b",
+          "last_updated": 1797118523,
+          "fair_fight": 53.3
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2737987,
+      "fair_fight": 7.13,
+      "bs_estimate": 66235916,
+      "bs_estimate_human": "66.2m",
+      "bss_public": 15961,
+      "last_updated": 1797118852,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 15961,
+          "bs_estimate": 66235916,
+          "bs_estimate_human": "66.2m",
+          "last_updated": 1797118852,
+          "fair_fight": 7.13
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2741547,
+      "fair_fight": 51.15,
+      "bs_estimate": 4436419488,
+      "bs_estimate_human": "4.44b",
+      "bss_public": 130626,
+      "last_updated": 1796434085,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 130626,
+          "bs_estimate": 4436419488,
+          "bs_estimate_human": "4.44b",
+          "last_updated": 1796434085,
+          "fair_fight": 51.15
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2792163,
+      "fair_fight": 36.85,
+      "bs_estimate": 2266863008,
+      "bs_estimate_human": "2.27b",
+      "bss_public": 93374,
+      "last_updated": 1797109358,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 93374,
+          "bs_estimate": 2266863008,
+          "bs_estimate_human": "2.27b",
+          "last_updated": 1797109358,
+          "fair_fight": 36.85
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2798681,
+      "fair_fight": 41.62,
+      "bs_estimate": 2909906289,
+      "bs_estimate_human": "2.91b",
+      "bss_public": 105792,
+      "last_updated": 1797196275,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 105792,
+          "bs_estimate": 2909906289,
+          "bs_estimate_human": "2.91b",
+          "last_updated": 1797196275,
+          "fair_fight": 41.62
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2831421,
+      "fair_fight": 44.39,
+      "bs_estimate": 3320938995,
+      "bs_estimate_human": "3.32b",
+      "bss_public": 113017,
+      "last_updated": 1796400383,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 113017,
+          "bs_estimate": 3320938995,
+          "bs_estimate_human": "3.32b",
+          "last_updated": 1796400383,
+          "fair_fight": 44.39
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2845511,
+      "fair_fight": 37.82,
+      "bs_estimate": 2391818928,
+      "bs_estimate_human": "2.39b",
+      "bss_public": 95913,
+      "last_updated": 1797127862,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 95913,
+          "bs_estimate": 2391818928,
+          "bs_estimate_human": "2.39b",
+          "last_updated": 1797127862,
+          "fair_fight": 37.82
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2851728,
+      "fair_fight": 15.59,
+      "bs_estimate": 375558570,
+      "bs_estimate_human": "376m",
+      "bss_public": 38006,
+      "last_updated": 1797120355,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 38006,
+          "bs_estimate": 375558570,
+          "bs_estimate_human": "376m",
+          "last_updated": 1797120355,
+          "fair_fight": 15.59
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 2876127,
+      "fair_fight": 29.61,
+      "bs_estimate": 1443568664,
+      "bs_estimate_human": "1.44b",
+      "bss_public": 74513,
+      "last_updated": 1794081117,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 74513,
+          "bs_estimate": 1443568664,
+          "bs_estimate_human": "1.44b",
+          "last_updated": 1794081117,
+          "fair_fight": 29.61
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2941446,
+      "fair_fight": 25.96,
+      "bs_estimate": 1098770417,
+      "bs_estimate_human": "1.1b",
+      "bss_public": 65008,
+      "last_updated": 1797127649,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 65008,
+          "bs_estimate": 1098770417,
+          "bs_estimate_human": "1.1b",
+          "last_updated": 1797127649,
+          "fair_fight": 25.96
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 2947006,
+      "fair_fight": 24.53,
+      "bs_estimate": 976298254,
+      "bs_estimate_human": "976m",
+      "bss_public": 61278,
+      "last_updated": 1797122917,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 61278,
+          "bs_estimate": 976298254,
+          "bs_estimate_human": "976m",
+          "last_updated": 1797122917,
+          "fair_fight": 24.53
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3040120,
+      "fair_fight": 21.1,
+      "bs_estimate": 712508628,
+      "bs_estimate_human": "713m",
+      "bss_public": 52349,
+      "last_updated": 1797322260,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 52349,
+          "bs_estimate": 712508628,
+          "bs_estimate_human": "713m",
+          "last_updated": 1797322260,
+          "fair_fight": 21.1
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3129696,
+      "fair_fight": 18.59,
+      "bs_estimate": 545981963,
+      "bs_estimate_human": "546m",
+      "bss_public": 45825,
+      "last_updated": 1797127238,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 45825,
+          "bs_estimate": 545981963,
+          "bs_estimate_human": "546m",
+          "last_updated": 1797127238,
+          "fair_fight": 18.59
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3184717,
+      "fair_fight": 9.75,
+      "bs_estimate": 134968771,
+      "bs_estimate_human": "135m",
+      "bss_public": 22784,
+      "last_updated": 1797334526,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 22784,
+          "bs_estimate": 134968771,
+          "bs_estimate_human": "135m",
+          "last_updated": 1797334526,
+          "fair_fight": 9.75
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3366717,
+      "fair_fight": 17.48,
+      "bs_estimate": 479176074,
+      "bs_estimate_human": "479m",
+      "bss_public": 42930,
+      "last_updated": 1797125572,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 42930,
+          "bs_estimate": 479176074,
+          "bs_estimate_human": "479m",
+          "last_updated": 1797125572,
+          "fair_fight": 17.48
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3393413,
+      "fair_fight": 24.53,
+      "bs_estimate": 976298254,
+      "bs_estimate_human": "976m",
+      "bss_public": 61278,
+      "last_updated": 1797123081,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 61278,
+          "bs_estimate": 976298254,
+          "bs_estimate_human": "976m",
+          "last_updated": 1797123081,
+          "fair_fight": 24.53
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3448476,
+      "fair_fight": 21.82,
+      "bs_estimate": 764688554,
+      "bs_estimate_human": "765m",
+      "bss_public": 54232,
+      "last_updated": 1797110071,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 54232,
+          "bs_estimate": 764688554,
+          "bs_estimate_human": "765m",
+          "last_updated": 1797110071,
+          "fair_fight": 21.82
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3453094,
+      "fair_fight": 6.87,
+      "bs_estimate": 60823627,
+      "bs_estimate_human": "60.8m",
+      "bss_public": 15295,
+      "last_updated": 1797120306,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 15295,
+          "bs_estimate": 60823627,
+          "bs_estimate_human": "60.8m",
+          "last_updated": 1797120306,
+          "fair_fight": 6.87
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3460621,
+      "fair_fight": 26.67,
+      "bs_estimate": 1162684740,
+      "bs_estimate_human": "1.16b",
+      "bss_public": 66872,
+      "last_updated": 1797125000,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 66872,
+          "bs_estimate": 1162684740,
+          "bs_estimate_human": "1.16b",
+          "last_updated": 1797125000,
+          "fair_fight": 26.67
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3530291,
+      "fair_fight": 16.85,
+      "bs_estimate": 443028519,
+      "bs_estimate_human": "443m",
+      "bss_public": 41279,
+      "last_updated": 1797125586,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 41279,
+          "bs_estimate": 443028519,
+          "bs_estimate_human": "443m",
+          "last_updated": 1797125586,
+          "fair_fight": 16.85
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3578879,
+      "fair_fight": 17.16,
+      "bs_estimate": 460936067,
+      "bs_estimate_human": "461m",
+      "bss_public": 42105,
+      "last_updated": 1797125649,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 42105,
+          "bs_estimate": 460936067,
+          "bs_estimate_human": "461m",
+          "last_updated": 1797125649,
+          "fair_fight": 17.16
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3614131,
+      "fair_fight": 19.1,
+      "bs_estimate": 577864752,
+      "bs_estimate_human": "578m",
+      "bss_public": 47144,
+      "last_updated": 1796441851,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 47144,
+          "bs_estimate": 577864752,
+          "bs_estimate_human": "578m",
+          "last_updated": 1796441851,
+          "fair_fight": 19.1
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3616354,
+      "fair_fight": 16.96,
+      "bs_estimate": 449123960,
+      "bs_estimate_human": "449m",
+      "bss_public": 41562,
+      "last_updated": 1797123429,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 41562,
+          "bs_estimate": 449123960,
+          "bs_estimate_human": "449m",
+          "last_updated": 1797123429,
+          "fair_fight": 16.96
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3616938,
+      "fair_fight": 19.6,
+      "bs_estimate": 610400234,
+      "bs_estimate_human": "610m",
+      "bss_public": 48453,
+      "last_updated": 1796780669,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 48453,
+          "bs_estimate": 610400234,
+          "bs_estimate_human": "610m",
+          "last_updated": 1796780669,
+          "fair_fight": 19.6
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3637809,
+      "fair_fight": 8.3,
+      "bs_estimate": 93889642,
+      "bs_estimate_human": "93.9m",
+      "bss_public": 19003,
+      "last_updated": 1797120228,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 19003,
+          "bs_estimate": 93889642,
+          "bs_estimate_human": "93.9m",
+          "last_updated": 1797120228,
+          "fair_fight": 8.3
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3676243,
+      "fair_fight": 4.35,
+      "bs_estimate": 19815354,
+      "bs_estimate_human": "19.8m",
+      "bss_public": 8730,
+      "last_updated": 1797053425,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 8730,
+          "bs_estimate": 19815354,
+          "bs_estimate_human": "19.8m",
+          "last_updated": 1797053425,
+          "fair_fight": 4.35
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3801461,
+      "fair_fight": 2.25,
+      "bs_estimate": 2747940,
+      "bs_estimate_human": "2.75m",
+      "bss_public": 3251,
+      "last_updated": 1796429566,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 3251,
+          "bs_estimate": 2747940,
+          "bs_estimate_human": "2.75m",
+          "last_updated": 1796429566,
+          "fair_fight": 2.25
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3804482,
+      "fair_fight": 2.54,
+      "bs_estimate": 4168324,
+      "bs_estimate_human": "4.17m",
+      "bss_public": 4004,
+      "last_updated": 1796851382,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 4004,
+          "bs_estimate": 4168324,
+          "bs_estimate_human": "4.17m",
+          "last_updated": 1796851382,
+          "fair_fight": 2.54
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3845539,
+      "fair_fight": 6.65,
+      "bs_estimate": 56359350,
+      "bs_estimate_human": "56.4m",
+      "bss_public": 14723,
+      "last_updated": 1797137767,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 14723,
+          "bs_estimate": 56359350,
+          "bs_estimate_human": "56.4m",
+          "last_updated": 1797137767,
+          "fair_fight": 6.65
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3907450,
+      "fair_fight": 1.51,
+      "bs_estimate": 460606,
+      "bs_estimate_human": "461k",
+      "bss_public": 1331,
+      "last_updated": 1797275923,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 1331,
+          "bs_estimate": 460606,
+          "bs_estimate_human": "461k",
+          "last_updated": 1797275923,
+          "fair_fight": 1.51
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3944037,
+      "fair_fight": 3.36,
+      "bs_estimate": 9830652,
+      "bs_estimate_human": "9.83m",
+      "bss_public": 6149,
+      "last_updated": 1796416754,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 6149,
+          "bs_estimate": 9830652,
+          "bs_estimate_human": "9.83m",
+          "last_updated": 1796416754,
+          "fair_fight": 3.36
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
+    },
+    {
+      "player_id": 3977798,
+      "fair_fight": 2.5,
+      "bs_estimate": 3985079,
+      "bs_estimate_human": "3.99m",
+      "bss_public": 3915,
+      "last_updated": 1797310512,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 3915,
+          "bs_estimate": 3985079,
+          "bs_estimate_human": "3.99m",
+          "last_updated": 1797310512,
+          "fair_fight": 2.5
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 3980882,
+      "fair_fight": 1.96,
+      "bs_estimate": 1641944,
+      "bs_estimate_human": "1.64m",
+      "bss_public": 2513,
+      "last_updated": 1797340902,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 2513,
+          "bs_estimate": 1641944,
+          "bs_estimate_human": "1.64m",
+          "last_updated": 1797340902,
+          "fair_fight": 1.96
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": true
+    },
+    {
+      "player_id": 4396212,
+      "fair_fight": 1.27,
+      "bs_estimate": 129961,
+      "bs_estimate_human": "130k",
+      "bss_public": 707,
+      "last_updated": 1796465019,
+      "source": "bss",
+      "distribution": null,
+      "spies": [],
+      "available_estimates": {
+        "bss": {
+          "bss_public": 707,
+          "bs_estimate": 129961,
+          "bs_estimate_human": "130k",
+          "last_updated": 1796465019,
+          "fair_fight": 1.27
+        },
+        "premium": null,
+        "spies": null
+      },
+      "premium_insights_available": false
     }
   ]
 }
